@@ -1,0 +1,933 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CALLING U · 2027 제자훈련</title>
+<meta name="description" content="나를 따라오라. 사랑의교회 청년1국 2027 제자훈련생 모집 안내 · 서류 접수 2026.12.27 – 2027.1.16">
+<!-- 카카오톡·문자·SNS 링크 미리보기 (이미지 주소는 반드시 전체 주소) -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CALLING U">
+<meta property="og:title" content="CALLING U · 2027 청년1국 제자훈련">
+<meta property="og:description" content="나를 따라오라. 사랑의교회 청년1국 2027 제자훈련생 모집 · 서류 접수 2026.12.27 – 2027.1.16">
+<meta property="og:url" content="https://dkssudghdh1234.github.io/callingu-2027/">
+<meta property="og:image" content="https://dkssudghdh1234.github.io/callingu-2027/media/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="밤하늘 은하수 위의 별과 CALLING U, 나를 따라오라">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="robots" content="noimageindex">
+<meta name="theme-color" content="#05080f">
+<meta name="claude:search" content="사랑의교회 청년부 2027 제자훈련 CALLING U 모집 랜딩페이지입니다. 은하수와 산맥, 랜턴을 들고 걷는 청년, 능선을 따라 이어지는 공동체의 불빛을 담은 풀스크린 시네마틱 영상 인트로로 시작해 검은 화면에 차례로 떠오르는 고백과 다니엘 12장 3절(네온처럼 빛나는 '별'), 모집 일정과 지원 방법, 마감 카운트다운으로 이어집니다. 아이보리 바탕에 가는 세리프 워드마크와 넓은 자간의 작은 대문자를 쓴 고급 호텔 사이트풍 디자인입니다.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/@sun-typeface/suit@2.0.5/fonts/static/woff2/SUIT.css" rel="stylesheet">
+<link rel="preload" as="image" href="media/poster.jpg">
+<style>
+:root{
+  --ivory:#F6F2EB;--sand:#EEE5D9;--blush:#F2E6DC;--ink:#1F2328;--mute:#6C6760;--line:rgba(31,35,40,.16);
+  --taupe:#8B8075;--taupe-d:#74695E;--navy:#0B1322;--amber:#D4A466;
+  --sans:'SUIT',-apple-system,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;--serif:'Cinzel',Georgia,serif;
+  --ease:cubic-bezier(.2,.7,.2,1);--hdr:72px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{color-scheme:light;scroll-behavior:smooth;-webkit-text-size-adjust:100%;scroll-padding-top:0}
+/* 한 칸씩 스크롤: 터치는 CSS 스냅, 마우스·키보드는 아래 스크립트가 섹션 경계로 넘김 */
+/* 리바이블 방식: 페이지 전체(문서)는 움직이지 않고 안쪽 화면(main)만 넘김
+   → 카카오톡·인스타그램 같은 앱 안 브라우저가 주소 막대를 숨겼다 내렸다 하지 않아 화면 높이가 흔들리지 않음 */
+html,body{height:100%;overflow:hidden}
+main{position:fixed;inset:0;overflow-y:auto;overflow-x:hidden;overscroll-behavior:none;scroll-behavior:smooth;-webkit-overflow-scrolling:touch}
+html.ov-open main,html.menu-open main{overflow:hidden}
+@media (pointer:coarse){main{scrollbar-width:none}main::-webkit-scrollbar{display:none}}   /* 휴대폰: 넘길 때 오른쪽에 스크롤 막대가 비치지 않게(리바이블과 같게) */
+html:not(.wheel) main{scroll-snap-type:y mandatory}
+html.touchpage main{scroll-snap-type:none!important}   /* 터치는 아래 스크립트가 한 칸씩 넘김(리바이블 방식) */
+main>section{scroll-snap-align:start}
+/* 휴대폰·태블릿(html.tp): 브라우저 스크롤을 아예 쓰지 않음.
+   - 스크롤되는 영역이 없고 손짓도 브라우저가 가져가지 않아, 카카오톡 같은 앱의 주소 막대가 끼어들 일을 줄임
+   - 그래도 막대가 나타나 화면 높이가 바뀌면 섹션 높이는 --vh1(고정값)로 유지해 흔들리지 않게 함 */
+html.tp,html.tp body,html.tp main{touch-action:none;overscroll-behavior:none}
+html.tp main{overflow:hidden;scroll-behavior:auto;scroll-snap-type:none!important}
+html.tp main>section:not(.hero){min-height:calc(var(--vh1)*100)}
+html.tp .hero{height:calc(var(--vh1)*100)}
+html.tp .voices{touch-action:pan-x}
+html.tp .ov{touch-action:pan-y pinch-zoom}
+main>section:not(.hero){min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding-top:calc(var(--hdr) + clamp(6px,1.6vh,20px))!important}
+/* 머리줄이 투명이라 섹션은 화면 맨 위(0)에 맞춰 멈추고, 머리줄 높이만큼은 섹션 안 위쪽 여백으로 둠 */
+main>section:not(.hero)>.wrap{width:min(1180px,100% - clamp(36px,8vw,96px))}
+footer{scroll-snap-align:end}
+body{font-family:var(--sans);color:var(--ink);background:var(--ivory);line-height:1.75;word-break:keep-all;overflow-wrap:break-word;-webkit-font-smoothing:antialiased}
+img,video{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+:focus-visible{outline:2px solid var(--amber);outline-offset:3px}
+.cap{font-size:12px;font-weight:500;letter-spacing:.24em;text-transform:uppercase}
+.uline{display:inline-block;padding-bottom:3px;border-bottom:1px solid currentColor;font-size:12px;font-weight:500;letter-spacing:.2em;text-transform:uppercase;transition:opacity .3s}
+.uline:hover{opacity:.6}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;height:46px;padding:0 26px;font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;transition:background .35s,color .35s,border-color .35s}
+.btn-fill{background:var(--taupe);color:#fff}.btn-fill:hover{background:var(--taupe-d)}
+.btn-ghost{border:1px solid rgba(255,255,255,.7);color:#fff}.btn-ghost:hover{background:#fff;color:var(--ink)}
+.btn-line{border:1px solid var(--ink)}.btn-line:hover{background:var(--ink);color:var(--ivory)}
+svg.star{fill:currentColor}
+
+/* ── 머리줄 ── */
+header{position:fixed;inset:0 0 auto;z-index:50;height:var(--hdr);display:flex;justify-content:flex-end;align-items:center;padding:0 clamp(18px,4vw,48px);color:#fff}
+header nav{display:flex;gap:clamp(16px,2.3vw,30px)}
+header nav a{font-size:12px;font-weight:500;letter-spacing:.2em;transition:opacity .3s}
+header nav a:hover{opacity:.6}
+.mark{display:flex;flex-direction:column;align-items:center;gap:2px}
+.mark svg{width:22px;height:22px}
+.mark b{font-family:var(--serif);font-weight:400;font-size:11px;letter-spacing:.32em;padding-left:.32em}
+/* 별 워드마크: 화면 맨 아래 가운데. 첫 화면·바닥글에서는 숨김 */
+.dock{position:fixed;z-index:50;left:50%;bottom:clamp(14px,2.4vh,24px);transform:translateX(-50%);color:#fff;opacity:0;visibility:hidden;transition:opacity .4s,visibility .4s}
+.dock svg{width:17.6px;height:17.6px}
+.dock.show{opacity:1;visibility:visible}
+.dock.ink{color:var(--ink)}
+/* 첫 화면: 별만 먼저, 나머지는 1.8초 뒤 */
+.late{opacity:0;animation:show 3s ease-in-out 1.5s both}
+@keyframes show{from{opacity:0}to{opacity:1}}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+/* ── 첫 화면 영상 ── */
+.hero{position:relative;height:100vh;height:100svh;min-height:560px;overflow:hidden;background:var(--navy) url(media/poster.jpg) center/cover;color:#fff}
+@media (max-aspect-ratio:4/5){.hero{background-image:url(media/poster-9x16.jpg)}}
+.hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;background:
+  linear-gradient(180deg,rgba(6,10,20,.55) 0%,rgba(6,10,20,0) 22%,rgba(6,10,20,0) 55%,rgba(6,10,20,.6) 100%),
+  radial-gradient(ellipse 60% 55% at 50% 50%,rgba(6,10,20,.38),rgba(6,10,20,0) 70%)}
+.hero-c{position:relative;z-index:2;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:var(--hdr) 24px 90px}
+.hero-c .star{width:34px;height:34px;color:#fff;filter:drop-shadow(0 0 14px rgba(255,236,200,.65));opacity:0;animation:show 1s ease .2s forwards,spin 11.2s linear infinite}
+.hero-c .cap{margin-top:26px;opacity:.85;font-size:11px;letter-spacing:.34em}
+.hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(44px,8.4vw,112px);letter-spacing:.14em;line-height:1.05;margin:14px 0 0;padding-left:.14em;text-shadow:0 2px 30px rgba(0,0,0,.35)}
+.hero .call{margin-top:26px;font-size:clamp(20px,2.3vw,28px);font-weight:300;letter-spacing:.3em;padding-left:.3em}
+.hero .verse{margin-top:10px;font-size:clamp(13px,1.2vw,15px);font-weight:300;opacity:.85;letter-spacing:.04em}
+.hero .verse small{display:block;margin-top:4px;font-size:11px;letter-spacing:.24em;opacity:.8}
+.hero .acts{display:flex;gap:12px;margin-top:38px;flex-wrap:wrap;justify-content:center}
+/* 표지 등장: 별 → 메뉴·2027·CALLING U(1.5초 뒤) → 나머지(3.5초 뒤). 다시 돌아오면 처음부터 */
+.hero .s2,.hero .s3{opacity:0}
+.hero.on .s2{opacity:1;transition:opacity 3s ease-in-out 1.5s}
+.hero.on .s3{opacity:1;transition:opacity 3s ease-in-out 3.5s}
+/* 마지막: 모든 글자가 다 뜬 뒤(6.5초) 줄 위에 SCROLL */
+.hero .s4{opacity:0}
+.hero.on .s4{opacity:1;transition:opacity 2.4s ease-in-out 6.5s}
+.scroll-hint{position:absolute;z-index:2;left:50%;bottom:64px;transform:translateX(-50%);color:#fff;font-size:10px;font-weight:500;letter-spacing:.42em;padding-left:.42em;text-transform:uppercase}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.hero-tools{position:absolute;z-index:2;right:clamp(18px,4vw,48px);bottom:34px;display:flex;align-items:center;gap:22px}
+.hero-tools .uline{color:#fff}
+.pp{width:34px;height:34px;border:1px solid rgba(255,255,255,.55);border-radius:50%;display:grid;place-items:center}
+.pp svg{width:11px;height:11px;fill:#fff}
+.cue{position:absolute;z-index:2;left:50%;bottom:0;width:1px;height:54px;background:rgba(255,255,255,.25);overflow:hidden}
+.cue::after{content:"";position:absolute;left:0;top:-50%;width:1px;height:50%;background:#fff;animation:cue 2.4s var(--ease) infinite}
+@keyframes cue{to{top:100%}}
+
+/* ── 공통 섹션 ── */
+section{position:relative}
+.wrap{width:min(1180px,100% - clamp(36px,8vw,96px));margin:0 auto}
+.lbl{color:var(--mute)}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity 1.2s var(--ease),transform 1.2s var(--ease)}
+.reveal.on{opacity:1;transform:none}
+
+/* 검은 배경 섹션 (2·3번째) — 문장이 차례로 페이드인 */
+.night{background:#000;color:#fff;text-align:center;align-items:center;padding:clamp(56px,8vw,110px) 24px}
+.fx .f{opacity:0}
+.fx.on .f{opacity:1;transition:opacity 3s ease-in-out}
+.fx.on .f1{transition-delay:.6s}
+.fx.on .f2{transition-delay:2.6s}
+.fx.on .f3{transition-delay:4.6s}
+/* 2~5p(검은 섹션): 첫 문구 0.4초에 시작, 뒤 문구도 0.2초씩 당겨 2초 간격 유지 */
+.night.on .f1{transition-delay:.4s}
+.night.on .f2{transition-delay:2.4s}
+.night.on .f3{transition-delay:4.4s}
+/* 성경 본문은 조금 옅게 */
+.night .scripture{color:rgba(255,255,255,.58)}
+.night .scripture cite{display:block;margin-top:14px;font-style:normal;font-size:11px;letter-spacing:.3em;color:rgba(255,255,255,.42)}
+#about p{font-size:clamp(19px,2.3vw,30px);font-weight:300;line-height:1.75;max-width:30em}
+#about p+p{margin-top:clamp(14px,2vw,22px);color:rgba(255,255,255,.78)}
+#promise .lead{font-size:clamp(19px,2.2vw,28px);font-weight:300;line-height:1.75;max-width:30em}
+#promise blockquote{margin-top:clamp(40px,6vh,64px);font-size:clamp(16px,1.7vw,21px);font-weight:300;line-height:2}
+/* 4p 나를 따라오라 */
+#follow h2{font-size:clamp(30px,4.4vw,56px);font-weight:300;letter-spacing:.3em;padding-left:.3em}
+#follow blockquote{margin-top:clamp(26px,4vh,40px);font-size:clamp(16px,1.7vw,21px);font-weight:300;line-height:2}
+#follow .call-today{margin-top:clamp(48px,8vh,84px);font-size:clamp(17px,1.9vw,24px);font-weight:300;line-height:1.85}
+/* 5p TOGETHER: 밤하늘 사진 전면 */
+.night.photo{background:#05080f no-repeat}
+.photo::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 70% 60% at 50% 50%,rgba(3,6,14,.55),rgba(3,6,14,.15) 75%)}
+.photo>*{position:relative}
+#follow h2,#follow .call-today{text-shadow:0 2px 24px rgba(0,0,0,.6)}
+#together .star{display:block;width:30px;height:30px;margin:0 auto 22px;color:#fff;filter:drop-shadow(0 0 14px rgba(255,236,200,.65));animation:spin 11.2s linear infinite}
+#together .cap{font-family:var(--serif);font-size:clamp(13px,1.2vw,15px);letter-spacing:.5em;padding-left:.5em;color:rgba(255,255,255,.85)}
+#together p.t{margin-top:clamp(30px,5vh,48px);font-size:clamp(18px,2.1vw,27px);font-weight:300;line-height:1.85;text-shadow:0 2px 24px rgba(0,0,0,.6)}
+#together .hl{font-style:normal;font-weight:600;color:#FFFDF8;text-shadow:0 0 3px rgba(255,255,255,.6),0 0 10px rgba(255,255,255,.45),0 0 22px rgba(255,244,226,.3)}
+#together p.t+p.t{margin-top:clamp(18px,3vh,30px)}
+/* 「별」 네온 — 표지의 별처럼 빛나게 */
+.neon{display:inline-block;color:#fff;font-weight:700;padding:0 .06em;text-shadow:0 0 2px rgba(255,255,255,.8),0 0 5px rgba(255,255,255,.72),0 0 12px rgba(255,236,204,.64),0 0 22px rgba(255,208,138,.48),0 0 38px rgba(255,184,92,.32);animation:glow 2.6s ease-in-out infinite alternate}
+@keyframes glow{from{text-shadow:0 0 2px rgba(255,255,255,.8),0 0 4px rgba(255,255,255,.64),0 0 9px rgba(255,236,204,.48),0 0 16px rgba(255,208,138,.32),0 0 26px rgba(255,184,92,.2)}}
+#promise .mission{margin-top:clamp(44px,7vh,72px);font-size:clamp(16px,1.8vw,22px);font-weight:300;line-height:1.85}
+#promise .mission .star{display:block;width:30px;height:30px;margin:0 auto 22px;color:#fff;filter:drop-shadow(0 0 14px rgba(255,236,200,.65));animation:spin 11.2s linear infinite}
+
+/* 6p·7p: 앞의 밤 장면을 밝게 반전 — 아이보리 바탕, 잉크색 글자, 같은 별과 자간 */
+.light{color:var(--ink);text-align:center;padding:clamp(36px,5vw,72px) 0}
+#voices{background:var(--ivory)}
+#gallery{background:#EFE8DE}
+.lhead .star{display:block;width:26px;height:26px;margin:0 auto 16px;color:var(--taupe);animation:spin 11.2s linear infinite}
+.lhead .cap{font-family:var(--serif);font-size:clamp(12px,1.1vw,14px);letter-spacing:.5em;padding-left:.5em;color:var(--taupe-d)}
+.lhead h2{margin-top:14px;font-size:clamp(24px,2.8vw,36px);font-weight:300;line-height:1.45}
+.ph-empty{display:grid;place-items:center;align-content:center;gap:10px;background:linear-gradient(160deg,#E9E0D3,#DDD1C0);color:var(--taupe-d);font-size:12px;letter-spacing:.2em}
+.ph-empty svg{width:22px;height:22px;fill:currentColor;opacity:.7}
+/* 6p 훈련생 이야기 */
+.voices{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(18px,2.6vw,36px);margin-top:clamp(26px,4.5vh,44px);text-align:left}
+.voice{display:flex;flex-direction:column}
+.voice .pic{aspect-ratio:4/3;max-height:30vh;max-height:30svh;width:100%;overflow:hidden;background:#E4DACC}
+.voice .pic img{width:100%;height:100%;object-fit:cover}
+.voice .pic.ph-empty{aspect-ratio:4/3}
+.voice blockquote{position:relative;margin-top:22px;padding-top:22px;border-top:1px solid var(--line);font-size:15px;line-height:1.85;color:#3d3f43}
+.voice blockquote::before{content:"“";position:absolute;top:-2px;left:0;transform:translateY(-55%);padding-right:10px;background:var(--ivory);font-family:Georgia,serif;font-size:40px;line-height:1;color:var(--taupe)}
+.voice figcaption{margin-top:14px;display:flex;align-items:baseline;gap:10px}
+.voice figcaption b{font-size:15px;font-weight:600}
+.voice figcaption span{font-size:11px;letter-spacing:.18em;color:var(--mute)}
+/* 7p 활동 사진 */
+/* YHM 홈페이지 갤러리 형태: 3열 벽돌식, 22px 둥근 모서리, 은은한 그림자, 흑백 → 마우스 올리면 컬러·살짝 떠오름, 4.2초 페이드인 */
+.gallery{columns:3;column-gap:1.4rem;margin-top:clamp(28px,4.5vh,48px);text-align:left}
+.gallery .gi{display:block;width:100%;padding:0;break-inside:avoid;margin:0 0 1.4rem;border-radius:22px;overflow:hidden;transform:translateZ(0);background:#E4DACC;
+  box-shadow:0 8px 28px rgba(12,12,12,.10),0 2px 8px rgba(12,12,12,.06);transition:transform 1.2s var(--ease),box-shadow 1.2s var(--ease),opacity 6s var(--ease);opacity:0;cursor:default}
+.gallery .gi.show{opacity:1}
+.gallery .gi.act{transform:translateY(-.55rem);box-shadow:0 28px 56px rgba(12,12,12,.20),0 10px 20px rgba(12,12,12,.10)}
+@media (hover:hover){.gallery .gi:hover{transform:translateY(-.55rem);box-shadow:0 28px 56px rgba(12,12,12,.20),0 10px 20px rgba(12,12,12,.10)}.gallery .gi:hover img{filter:grayscale(0);transform:scale(1.03)}}
+.gallery .gi{-webkit-tap-highlight-color:transparent}
+.gallery .gi img{display:block;width:100%;height:auto;filter:grayscale(1);transition:filter 1.2s var(--ease),transform 1.6s var(--ease);user-select:none;-webkit-user-drag:none}
+.gallery .gi.act img{filter:grayscale(0);transform:scale(1.03)}
+/* 사진 저장 막기: 손가락·마우스가 사진 파일이 아니라 바깥 상자에 닿게 함(길게 누르기·끌기 저장 메뉴가 뜨지 않음) */
+.gallery .gi,.voices .pic{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}
+.gallery .gi img,.voices .pic img{pointer-events:none;-webkit-touch-callout:none;-webkit-user-drag:none}
+.gallery .gi .ph-empty{width:100%}
+.gmore{margin-top:clamp(10px,2vh,24px);opacity:0;transition:opacity 1.6s var(--ease),background .35s,color .35s}
+.gmore.show{opacity:1}
+.pback{margin-top:clamp(28px,5vh,56px)}
+/* 전체 사진: 따로 열리는 한 장짜리 화면(#photos) — 같은 갤러리 형태, 자체 스크롤 */
+.ov{position:fixed;inset:0;z-index:80;background:#EFE8DE;color:var(--ink);overflow-y:auto;overscroll-behavior:contain;opacity:0;visibility:hidden;transition:opacity .5s,visibility .5s}
+.ov.open{opacity:1;visibility:visible}
+html.ov-open{overflow:hidden}
+.pbar{position:sticky;top:0;z-index:2;display:flex;align-items:center;justify-content:space-between;height:var(--hdr);padding:0 clamp(18px,4vw,48px);background:#EFE8DE}
+.pbar a{font-size:12px;letter-spacing:.16em}
+.pbar .mark{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:12px;letter-spacing:.42em;color:var(--ink)}
+.pbar .mark svg{width:15px;height:15px}
+.pbody{padding:clamp(20px,4vh,48px) 0 clamp(60px,10vh,120px);text-align:center}
+.pbody .count{margin-top:10px;font-size:12px;letter-spacing:.14em;color:var(--mute)}
+@media (min-width:1400px){#allGrid{columns:4}}
+
+/* 모집 일정 */
+#recruit{padding:clamp(24px,4vh,72px) 0}
+.rhead{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap}
+.rhead h2{font-size:clamp(28px,3.2vw,42px);font-weight:300;margin-top:14px}
+/* 모집 일정: 세로 목록 */
+.sched{list-style:none;margin-top:clamp(18px,3vh,28px);border-top:1px solid var(--ink)}
+.sched li{display:grid;grid-template-columns:56px minmax(0,1fr) minmax(0,1.25fr) 96px;align-items:center;gap:16px;padding:clamp(5px,.9vh,12px) 4px;border-bottom:1px solid var(--line)}
+.sched .n{font-family:var(--serif);font-size:13px;letter-spacing:.2em;color:var(--taupe)}
+.sched h3{font-size:clamp(16px,1.4vw,18px);font-weight:500}
+.sched h3{line-height:1.45}.sched h3 small{display:block;font-size:12.5px;font-weight:400;color:var(--mute);margin-top:1px}
+.sched time{font-size:14px;color:#3d3f43}
+.sched .st{justify-self:end;font-size:11px;font-weight:600;letter-spacing:.12em;padding:4px 10px;border:1px solid var(--taupe);color:var(--taupe-d);white-space:nowrap}
+.sched .st.now{background:var(--taupe);color:#fff}
+.sched .done{opacity:.45}
+.sched .cur{background:#fff}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);margin-top:clamp(10px,2vh,24px);border-top:1px solid var(--line)}
+.facts div{padding:clamp(12px,2.2vh,24px) 22px 0 0}
+.facts div+div{padding-left:22px;border-left:1px solid var(--line)}
+.facts dt{color:var(--mute);font-size:11px;letter-spacing:.22em}
+.facts dd{margin-top:6px;font-size:14.5px;line-height:1.7}
+
+/* 지원 */
+#apply{background:var(--sand);text-align:center;padding:clamp(32px,4vw,64px) 24px clamp(80px,8vw,104px)}
+#apply h2{font-size:clamp(28px,3.4vw,44px);font-weight:300;margin-top:16px;line-height:1.45}
+#apply p{margin:18px auto 0;max-width:560px;color:#3d3f43;font-size:15px}
+.apply-links,.ov-links{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:22px}
+/* 지원 자격·필요 서류: 따로 열리는 문서 화면 */
+.doc{background:var(--sand)}
+.doc .pbar{background:var(--sand);gap:24px}
+.dwrap{max-width:860px;margin:0 auto;padding:0 clamp(18px,4vw,40px);text-align:left}
+.dwrap .lhead{text-align:center}
+.notice{margin-top:clamp(22px,3.5vh,34px);font-size:14.5px;line-height:1.8;color:#3d3f43}
+.notice a{text-decoration:underline;text-underline-offset:3px}
+.dh{margin-top:clamp(30px,5vh,48px);font-size:13px;font-weight:600;letter-spacing:.14em;color:var(--taupe-d)}
+.qlist{list-style:none;margin-top:14px;border-top:1px solid var(--ink)}
+.qlist>li{display:grid;grid-template-columns:52px minmax(0,1fr);gap:12px;padding:18px 2px;border-bottom:1px solid var(--line)}
+.qlist>li>b{font-family:var(--serif);font-weight:400;font-size:13px;letter-spacing:.2em;color:var(--taupe);padding-top:3px}
+.qlist p{font-size:clamp(15px,1.35vw,17px);line-height:1.7}
+.qlist strong{font-weight:600;border-bottom:1px solid var(--ink)}
+.qlist small{display:block;margin-top:6px;font-size:13.5px;line-height:1.75;color:var(--mute)}
+.school{margin-top:12px;display:grid;gap:6px}
+.school div{display:grid;grid-template-columns:84px minmax(0,1fr);gap:12px;font-size:14px;line-height:1.7}
+.school dt{font-weight:600}
+.marks{list-style:none;margin-top:14px;display:grid;gap:6px}
+.marks li{position:relative;padding-left:18px;font-size:13.5px;line-height:1.75;color:var(--mute)}
+.marks li::before{content:'※';position:absolute;left:0;top:0;font-size:11px}
+.doc .ov-links{margin-top:clamp(30px,5vh,48px)}
+/* FAQ: 질문을 누르면 답이 펼쳐짐 */
+.notice.center{text-align:center}
+.faq-list{margin-top:clamp(22px,3.5vh,34px);border-top:1px solid var(--ink)}
+.faq-list details{border-bottom:1px solid var(--line)}
+.faq-list summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:52px minmax(0,1fr) 24px;gap:12px;align-items:center;padding:18px 2px;font-size:clamp(15px,1.35vw,17px);line-height:1.6}
+.faq-list summary::-webkit-details-marker{display:none}
+.faq-list summary b{font-family:var(--serif);font-weight:400;font-size:13px;letter-spacing:.16em;color:var(--taupe)}
+.faq-list summary::after{content:"+";font-size:24px;font-weight:300;line-height:1;color:var(--taupe-d);transition:transform .3s var(--ease);justify-self:end}
+.faq-list details[open] summary::after{transform:rotate(45deg)}
+.faq-list details p{padding:0 2px 22px 64px;font-size:14.5px;line-height:1.85;color:#3d3f43}
+.faq-list .ask{color:var(--taupe-d);border-bottom:1px solid currentColor}
+@media (max-width:600px){.faq-list summary{grid-template-columns:40px minmax(0,1fr) 20px}.faq-list details p{padding-left:52px}}
+/* 지원 자격·필요 서류 위쪽 메뉴, 맨 아래 별 */
+.pnav{display:flex;gap:26px;margin-left:auto}
+.pnav a{font-size:12px;font-weight:500;letter-spacing:.2em}
+.pnav a:hover{opacity:.6}
+.ov-mark{margin-top:clamp(40px,7vh,72px);color:var(--ink)}
+.ov-mark svg{width:17.6px;height:17.6px}
+/* 메뉴 버튼(작대기 3개, 좁은 화면) */
+.menu-btn{display:none;flex-direction:column;gap:7px;width:30px;padding:12px 0;margin-left:auto;color:inherit;cursor:pointer}
+.menu-btn span{display:block;height:1px;width:100%;background:currentColor;transition:transform .5s var(--ease),width .5s var(--ease),opacity .3s}
+.menu-btn span:nth-child(2){width:65%;margin-left:auto}
+.menu-btn:hover span:nth-child(2){width:100%}
+html.menu-open .menu-btn span:nth-child(1){transform:translateY(8px) rotate(20deg)}
+html.menu-open .menu-btn span:nth-child(2){opacity:0}
+html.menu-open .menu-btn span:nth-child(3){transform:translateY(-8px) rotate(-20deg)}
+html.menu-open{overflow:hidden}
+html.menu-open header{z-index:1000;color:#f1f1f1!important}
+/* 전체 메뉴 화면: 위에서 아래로 내려오는 검은 막 + 항목이 차례로 떠오름 (YHM과 같은 방식, 글꼴만 SUIT) */
+.menu-ov{position:fixed;inset:0;z-index:900;background:#0c0c0c;color:#f1f1f1;display:flex;align-items:center;justify-content:center;clip-path:inset(0 0 100% 0);transition:clip-path .9s var(--ease)}
+html.menu-open .menu-ov{clip-path:inset(0 0 0 0)}
+.menu-ov nav{text-align:center}
+.menu-ov a{display:block;margin:clamp(.2rem,.9vh,.8rem) 0;font-family:var(--sans);font-weight:200;text-transform:uppercase;font-size:clamp(1.3rem,min(4.5vw,4.4vh),2.6rem);letter-spacing:.3rem;line-height:1.55;color:#8a8a8a;opacity:0;transform:translateY(1.5rem);transition:color .4s,letter-spacing .6s var(--ease)}
+.menu-ov a:hover,.menu-ov a:focus-visible{color:#f1f1f1;letter-spacing:.45rem}
+.menu-ov a i{display:block;font-style:normal;font-weight:400;font-size:.8rem;letter-spacing:.4rem;color:#5e5e5e;line-height:1;margin-top:-.3rem}
+html.menu-open .menu-ov a{opacity:1;transform:none;transition:opacity .7s var(--ease),transform .7s var(--ease),color .4s,letter-spacing .6s var(--ease)}
+html.menu-open .menu-ov a:nth-child(1){transition-delay:0.35s}
+html.menu-open .menu-ov a:nth-child(2){transition-delay:0.45s}
+html.menu-open .menu-ov a:nth-child(3){transition-delay:0.55s}
+html.menu-open .menu-ov a:nth-child(4){transition-delay:0.65s}
+html.menu-open .menu-ov a:nth-child(5){transition-delay:0.75s}
+html.menu-open .menu-ov a:nth-child(6){transition-delay:0.85s}
+html.menu-open .menu-ov a:nth-child(7){transition-delay:0.95s}
+html.menu-open .menu-ov a:nth-child(8){transition-delay:1.05s}
+
+.dday{display:flex;justify-content:center;gap:clamp(18px,4vw,44px);margin:14px 0 28px}
+.dday div{min-width:64px}
+.dday b{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(34px,4.4vw,52px);line-height:1}
+.dday span{display:block;margin-top:10px;font-size:10.5px;letter-spacing:.24em;color:var(--mute)}
+.dmsg{font-size:11px;color:var(--taupe-d);margin-top:32px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);max-width:900px;margin:24px auto 0;text-align:left;border-top:1px solid rgba(31,35,40,.2)}
+.steps li{list-style:none;padding:22px 20px 0 0;font-size:14px;line-height:1.8}
+.steps li+li{padding-left:20px;border-left:1px solid rgba(31,35,40,.2)}
+.steps b{display:block;font-family:var(--serif);font-weight:400;font-size:12px;letter-spacing:.2em;color:var(--taupe-d);margin-bottom:8px}
+
+footer{background:var(--navy);color:rgba(255,255,255,.75);text-align:center;padding:70px 24px 50px;font-size:13px}
+footer .star{width:22px;height:22px;margin:0 auto;color:#fff}
+footer .wm{display:block;margin-top:14px;font-family:var(--serif);color:#fff;font-size:22px;letter-spacing:.3em;padding-left:.3em}
+footer p{margin-top:16px;line-height:1.9}
+a[href^="mailto:"]{color:inherit;text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px;word-break:break-all}
+footer small{display:block;margin-top:34px;font-size:11px;opacity:.55;letter-spacing:.08em}
+
+/* 영상 크게 보기 */
+@media (max-width:600px){.apply-links{flex-direction:column;align-items:center}.apply-links .btn{width:min(240px,100%);justify-content:center;text-align:center}}
+/* 휴대폰: 4p·5p 글 묶음을 화면 가운데(50%)보다 위(37.5%)로 — 가운데에서 25% 위 */
+.hero-c .star,#together .star,#promise .mission .star,.lhead .star{will-change:transform}
+@media (max-width:600px){#follow>*,#together>*{top:-12.5vh;top:-12.5svh}html.tp #follow>*,html.tp #together>*{top:calc(var(--vh1)*-12.5)}}
+/* 2p: 글 묶음을 화면 가운데(50%)보다 위(40%)로 — 가운데에서 20% 위, 모든 화면 */
+#about>*{position:relative;top:-10vh;top:-10svh}
+html.tp #about>*{top:calc(var(--vh1)*-10)}
+/* 하단 별 표시(dock)가 보이는 밝은 섹션은 아래에 그만큼 자리를 비워 둠 */
+#voices,#recruit,#apply{padding-bottom:calc(clamp(14px,2.4vh,24px) + 52px)!important}
+/* 높이가 낮은 노트북 화면(브라우저 창 높이 800px 이하): 고백·모집 일정·지원을 한 화면에 맞춤 */
+@media (min-width:821px) and (max-height:800px){
+  #voices .lhead .star,#apply .star{margin-bottom:8px}
+  #voices .lhead h2{font-size:clamp(22px,2.4vw,30px);margin-top:8px;line-height:1.35}
+  .voices{margin-top:16px}
+  .night{padding-bottom:calc(clamp(14px,2.4vh,24px) + 52px)}
+  .voice .pic{max-height:22vh}
+  .voice blockquote{margin-top:14px;padding-top:14px;font-size:14px;line-height:1.7}
+  .voice figcaption{margin-top:8px}
+  .rhead h2{font-size:clamp(24px,2.6vw,32px);margin-top:8px}
+  .sched{margin-top:12px}
+  .sched li{padding:3px 4px}
+  .sched h3{font-size:15px;line-height:1.35}.sched h3 small{font-size:12px}
+  .sched time{font-size:13.5px}
+  .facts{margin-top:8px}.facts div{padding-top:10px}
+  .facts dd{font-size:13.5px;line-height:1.55;margin-top:4px}
+  #apply h2{font-size:clamp(26px,2.8vw,34px);margin-top:8px;line-height:1.35}
+  #apply p{margin-top:10px;font-size:14px}
+  .dmsg{margin-top:14px}
+  .dday{margin:8px 0 12px}.dday b{font-size:clamp(30px,3.4vw,40px)}.dday span{margin-top:6px}
+  .apply-links{margin-top:12px}
+  .steps{margin-top:16px}.steps li{padding-top:12px;font-size:13.5px;line-height:1.65}.steps b{margin-bottom:4px}
+}
+dialog{border:0;padding:0;max-width:none;max-height:none;width:100vw;height:100vh;height:100dvh;background:#000}
+dialog::backdrop{background:#000}
+dialog video{width:100%;height:100%;object-fit:contain}
+dialog button{position:fixed;top:18px;right:22px;color:#fff;font-size:12px;letter-spacing:.24em;padding:10px;border-bottom:1px solid #fff}
+
+@media (max-width:900px){
+  .facts{grid-template-columns:1fr 1fr;row-gap:26px}
+  .facts div:nth-child(3){padding-left:0;border-left:0}
+}
+@media (max-width:820px){
+  .menu-btn{display:flex}
+  header nav,.pnav{display:none}
+  .sched li{grid-template-columns:44px minmax(0,1fr) auto;row-gap:2px}
+  .sched time{grid-column:2;grid-row:2;font-size:13px}
+  .sched .st{grid-column:3;grid-row:1/3}
+}
+@media (max-width:600px){
+  :root{--hdr:60px}
+  .school div{grid-template-columns:1fr;gap:2px}
+  .qlist>li{grid-template-columns:40px minmax(0,1fr)}
+  .hero .acts .btn{height:44px;padding:0 20px;font-size:12px}
+  .hero-tools{left:0;right:0;bottom:24px;justify-content:center}
+  .cue,.scroll-hint{display:none}
+  .steps{grid-template-columns:1fr}
+  .voices{grid-template-columns:repeat(3,82%);overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}
+  .voice{scroll-snap-align:start}
+  .gallery{columns:2;column-gap:1rem}
+  .gallery .gi{margin-bottom:1rem;border-radius:16px}
+  .gallery .ph-empty{gap:4px;font-size:10px}
+  .gallery .ph-empty svg{width:16px;height:16px}
+  .pbar .mark b{display:none}
+  .steps li+li{padding-left:0;border-left:0;border-top:1px solid var(--line)}
+  .steps li{padding:18px 0}
+  .facts{grid-template-columns:1fr}
+  .facts div+div{padding-left:0;border-left:0}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .hero .s2,.hero .s3,.hero .s4,.reveal,.late,.hero-c .star,.fx .f,.gallery .gi{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<header id="hdr" class="late">
+  <nav id="nav" aria-label="페이지 안내"><a href="#about">소개</a><a href="#voices">고백</a><a href="#gallery">공동체</a><a href="#recruit">모집 일정</a><a href="#qualify">지원 자격</a><a href="#documents">필요 서류</a><a href="#faq">FAQ</a><a href="#apply">지원</a></nav>
+  <button type="button" class="menu-btn" id="menuBtn" aria-label="메뉴 열기" aria-expanded="false" aria-controls="menuOv"><span></span><span></span><span></span></button>
+</header>
+<a class="mark dock" id="dock" href="#top" aria-label="CALLING U 처음으로"><svg class="star" viewBox="-50 -50 100 100" aria-hidden="true"></svg><b class="brand"></b></a>
+
+<main>
+<section class="hero" id="top" aria-label="CALLING U 소개 영상">
+  <video id="bg" muted playsinline loop preload="auto" poster="media/poster.jpg" aria-hidden="true"></video>
+  <div class="hero-c">
+    <svg class="star" viewBox="-50 -50 100 100" aria-hidden="true"></svg>
+    <p class="cap s2">2027 Discipleship Training</p>
+    <h1 class="s2 brand"></h1>
+    <p class="call s3">나를 따라오라</p>
+    <p class="verse s3">내가 너희를 사람을 낚는 어부가 되게 하리라<small>마태복음 4:19</small></p>
+    <div class="acts s3">
+      <a class="btn btn-ghost" href="#apply">제자훈련 지원하기</a>
+      <a class="btn btn-ghost" href="#about">훈련 알아보기</a>
+    </div>
+  </div>
+  <div class="hero-tools s3">
+    <button class="pp" id="pp" type="button" aria-label="배경 영상 일시정지"><svg viewBox="0 0 10 10" id="ppIcon"><rect x="1.5" y="1" width="2.4" height="8"/><rect x="6.1" y="1" width="2.4" height="8"/></svg></button>
+  </div>
+  <span class="cue s3" aria-hidden="true"></span>
+  <span class="scroll-hint s4" aria-hidden="true">Scroll</span>
+</section>
+
+<section id="about" class="fx night">
+  <p class="f f1">청년의 시간은 때론<br>끝을 알 수 없는 밤길처럼 느껴집니다.</p>
+  <p class="f f2">진로도, 관계도, 신앙도 한 치 앞이 보이지 않을 때가 있습니다.</p>
+</section>
+
+<section id="promise" class="fx night" aria-label="다니엘 12장 3절">
+  <p class="lead f f1">그러나 어두운 밤하늘 같은 인생에도<br>하나님의 약속이 별처럼 빛나고 있습니다.</p>
+  <blockquote class="f f2 scripture">지혜 있는 자는 궁창의 빛과 같이 빛날 것이요<br>많은 사람을 옳은 데로 돌아오게 한 자는 <span class="neon">별</span>과 같이 영원토록 빛나리라<cite>다니엘 12:3</cite></blockquote>
+  <p class="mission f f3"><svg class="star" viewBox="-50 -50 100 100" aria-hidden="true"></svg>갈 길을 잃어버린 시대 속에서 별은 제자를 상징합니다.<br>빛으로 옳은 길을 따라 행하고 걸어가는 자가 예수님의 제자입니다.</p>
+</section>
+
+<section id="follow" class="fx night photo" aria-label="마태복음 4장 19절" data-land="media/follow-16x9.jpg,2400,1340" data-port="media/follow-9x16.jpg,1200,2150">
+  <h2 class="f f1">나를 따라오라</h2>
+  <blockquote class="f f2 scripture">내가 너희를 사람을 낚는 어부가 되게 하리라<cite>마태복음 4:19</cite></blockquote>
+  <p class="call-today f f3">평범한 일상 속에서 제자들을 부르셨던 예수님께서<br>오늘, 당신을 부르십니다.</p>
+</section>
+
+<section id="together" class="fx night photo" aria-label="Together" data-land="media/together-16x9.jpg,2400,1340" data-port="media/together-9x16.jpg,1200,2148">
+  <div class="f f1"><svg class="star" viewBox="-50 -50 100 100" aria-hidden="true"></svg><p class="cap">Together</p></div>
+  <p class="t f f2">밤하늘에 별은 홀로 있지 않습니다.<br>수많은 별이 세상을 비추고 있습니다.</p>
+  <p class="t f f3">주님의 부르심에 응답한 지체들과 <em class="hl">함께</em><br><em class="hl">서로</em>를 붙들어 주며 예수님을 따라갑니다.</p>
+</section>
+
+<section id="voices" class="fx light" aria-label="훈련생 이야기">
+  <div class="wrap">
+    <div class="lhead f f1"><svg class="star" viewBox="-50 -50 100 100" aria-hidden="true"></svg><p class="cap">Testimony</p><h2>훈련이 끝난 뒤,<br>무엇이 달라졌나요?</h2></div>
+    <div class="voices f f2" id="voiceList"></div>
+  </div>
+</section>
+
+<section id="gallery" class="fx light" aria-label="제자훈련 활동 사진">
+  <div class="wrap">
+    <div class="lhead f f1"><svg class="star" viewBox="-50 -50 100 100" aria-hidden="true"></svg><p class="cap">Community</p><h2>제자로, 함께 걸어온 시간</h2></div>
+    <div class="gallery" id="galleryGrid"></div>
+    <a class="btn btn-line gmore" href="#photos">전체 사진 보기</a>
+  </div>
+</section>
+
+<section id="recruit">
+  <div class="wrap">
+    <div class="rhead reveal">
+      <div><p class="cap lbl">2027 Recruitment</p><h2>모집 일정</h2></div>
+    </div>
+    <ol class="sched reveal" id="rail"></ol>
+    <dl class="facts reveal" id="facts"></dl>
+  </div>
+</section>
+
+<section id="apply">
+  <div class="reveal">
+    <p class="cap lbl">Apply</p>
+    <h2>제자훈련을 통해<br>주님의 부르심에 응답하세요.</h2>
+    <p id="applyLead"></p>
+    <p class="dmsg cap" id="dmsg"></p>
+    <div class="dday" id="dday"></div>
+    <div class="apply-links"><a class="btn btn-line" href="#qualify">제자훈련 지원 자격</a><a class="btn btn-line" href="#documents">제자훈련 필요 서류</a><a class="btn btn-line" href="#faq">FAQ</a></div>
+    <ol class="steps">
+      <li><b>Step 01</b>현재 GBS 리더에게 제자훈련 지원서를 받습니다.</li>
+      <li><b>Step 02</b>지원서를 작성해<br><span style="white-space:nowrap"><a href="mailto:yoomin7598@sarang.org">yoomin7598@sarang.org</a>로</span> 제출합니다.</li>
+      <li><b>Step 03</b>선발시험과 교역자 인터뷰를 거쳐 합격자를 발표합니다.</li>
+    </ol>
+  </div>
+</section>
+</main>
+
+
+<div id="photos" class="ov" role="dialog" aria-modal="true" aria-label="전체 사진" aria-hidden="true">
+  <div class="pbar"><a href="#gallery">← 돌아가기</a><span class="mark"><svg class="star" viewBox="-50 -50 100 100" aria-hidden="true"></svg><b class="brand"></b></span></div>
+  <div class="pbody"><div class="wrap">
+    <div class="lhead"><svg class="star" viewBox="-50 -50 100 100" aria-hidden="true"></svg><p class="cap">Community</p><h2>제자로, 함께 걸어온 시간</h2></div>
+    <div class="gallery" id="allGrid"></div>
+    <a class="btn btn-line pback" href="#gallery">돌아가기</a>
+  </div></div>
+</div>
+
+<div id="qualify" class="ov doc" role="dialog" aria-modal="true" aria-label="제자훈련 지원 자격" aria-hidden="true">
+  <div class="pbar"><a href="#apply">← 돌아가기</a><nav class="pnav" aria-label="페이지 안내"><a href="#about">소개</a><a href="#voices">고백</a><a href="#gallery">공동체</a><a href="#recruit">모집 일정</a><a href="#qualify">지원 자격</a><a href="#documents">필요 서류</a><a href="#faq">FAQ</a><a href="#apply">지원</a></nav><button type="button" class="menu-btn" aria-label="메뉴 열기" aria-expanded="false" aria-controls="menuOv"><span></span><span></span><span></span></button></div>
+  <div class="pbody"><div class="dwrap">
+    <div class="lhead"><svg class="star" viewBox="-50 -50 100 100" aria-hidden="true"></svg><p class="cap">Qualification</p><h2>제자훈련 지원 자격</h2></div>
+    <p class="notice">아래 1–7 항목을 충족한 자를 우선으로 고려하되, 제자훈련 모집·선발 및 향후 리더 서임 등은 청년부 교역자 사정회를 통해 최종 결정됩니다.</p>
+    <ol class="qlist">
+      <li><b>01</b><div><p>예수 그리스도께 대한 분명한 신앙고백을 가진 청년부 등록 청년</p><small>학습, 세례, 입교를 받지 못한 경우 교역자의 가이드에 따라 학습, 세례, 입교를 받아야 합니다.</small></div></li>
+      <li><b>02</b><div><p>2026년 8월 30일까지 교육국에 등국한 청년</p><small>훈련 중 결혼 예정자는 지원할 수 없습니다.</small></div></li>
+      <li><b>03</b><div><p>1990년 1월 1일 이후 출생한 청년</p><small>단, 장·단기 선교사후보생은 나이 및 결혼 제한이 없습니다.</small></div></li>
+      <li><b>04</b><div><p>제자훈련을 통해 리더로 파송되기까지 지속적으로 훈련에 우선순위를 두고 전적으로 헌신할 수 있는 청년</p></div></li>
+      <li><b>05</b><div><p>제자훈련 수료 후 청년부에서 리더로 최소 1년 6개월 이상 섬길 수 있는 청년</p></div></li>
+      <li><b>06</b><div><p>사랑의교회 청년부 주일 집회와 소그룹(GBS)을 성실히 출석하고 있는 청년</p></div></li>
+      <li><b>07</b><div><p>아래 학교 전형을 이수한 청년</p>
+        <dl class="school">
+          <div><dt>필수 학교</dt><dd>큐티학교</dd></div>
+          <div><dt>선택 학교</dt><dd>기도/전도학교, 기독교세계관학교, 통일선교학교, 일터학교 등 1개 이상을 선택하여 이수</dd></div>
+        </dl>
+        <ul class="marks">
+          <li>청년부 단기선교에 참여한 자는 선택 학교 이수로 간주합니다.</li>
+          <li>사랑의교회 ETC(전문인선교학교 기본훈련과정), ITC(전문인선교학교 심화훈련과정), 성경대학(구약, 신약, 택 1), 성경 파노라마, 교리대학 및 PSP 수료는 선택 학교 이수로 인정합니다.</li>
+          <li>대학부 리더로 섬겼던 청년은 필수 학교(큐티학교)만 이수하여도 지원이 가능합니다.</li>
+        </ul></div></li>
+    </ol>
+    <div class="ov-links"><a class="btn btn-line" href="#documents">제자훈련 필요 서류</a><a class="btn btn-line" href="#apply">돌아가기</a></div>
+    <div class="mark ov-mark"><svg class="star" viewBox="-50 -50 100 100" aria-hidden="true"></svg><b class="brand"></b></div>
+  </div></div>
+</div>
+
+<div id="documents" class="ov doc" role="dialog" aria-modal="true" aria-label="제자훈련 필요 서류" aria-hidden="true">
+  <div class="pbar"><a href="#apply">← 돌아가기</a><nav class="pnav" aria-label="페이지 안내"><a href="#about">소개</a><a href="#voices">고백</a><a href="#gallery">공동체</a><a href="#recruit">모집 일정</a><a href="#qualify">지원 자격</a><a href="#documents">필요 서류</a><a href="#faq">FAQ</a><a href="#apply">지원</a></nav><button type="button" class="menu-btn" aria-label="메뉴 열기" aria-expanded="false" aria-controls="menuOv"><span></span><span></span><span></span></button></div>
+  <div class="pbody"><div class="dwrap">
+    <div class="lhead"><svg class="star" viewBox="-50 -50 100 100" aria-hidden="true"></svg><p class="cap">Documents</p><h2>제자훈련 필요 서류</h2></div>
+    <h3 class="dh">지원 시 필요한 서류</h3>
+    <ol class="qlist">
+      <li><b>01</b><div><p>제자훈련 지원서 1부</p><small>최근 6개월 이내 사진 첨부 필수</small></div></li>
+      <li><b>02</b><div><p>리더 추천서 2부</p><small>현 텀(26년 하반기) GBS 리더의 추천서 1부, 전 텀(26년 상반기) GBS 리더의 추천서 1부. 리더 사임 등으로 추천받을 수 없는 경우 그 이전 리더의 추천서를 첨부하고, 이전 리더의 추천도 불가할 경우에는 전 리더명을 모두 기재하고 사유를 밝혀 주세요.</small></div></li>
+      <li><b>03</b><div><p>학교 수료증 사본 또는 단기선교 확인증</p><small>수료증 분실 시 소속 국 교육국장의 확인이 필요합니다. 단기선교 확인증은 해외선교국장 또는 한반도이웃사랑선교국장(NK 단기선교인 경우)에게 요청합니다.</small></div></li>
+    </ol>
+    <h3 class="dh">지원서 작성 · 제출 순서</h3>
+    <ol class="qlist">
+      <li><b>01</b><div><p>현(現) 리더에게 제자훈련 지원서를 받아 작성합니다.</p></div></li>
+      <li><b>02</b><div><p>리더 추천서 작성을 현 텀 GBS 리더와 전 텀 GBS 리더에게 의뢰합니다.</p></div></li>
+      <li><b>03</b><div><p>작성한 지원서를 워드 파일로 각 국 교역자 E-mail로 제출합니다.</p><small>학교 수료증 사본도 함께 제출합니다.</small></div></li>
+      <li><b>04</b><div><p>리더 추천서는 각 리더가 각 국 교역자 E-mail로 제출합니다.</p></div></li>
+      <li><b>05</b><div><p>지원서와 추천서 모두 <strong>2027년 1월 16일(토) 자정</strong>까지 제출해 주세요.</p><small>제출 기한을 꼭 지켜 주시기 바랍니다.</small></div></li>
+    </ol>
+    <p class="notice">청년1국 제출 · 문의 <a href="mailto:yoomin7598@sarang.org">yoomin7598@sarang.org</a></p>
+    <ul class="marks">
+      <li>다른 문서 편집 프로그램으로 지원서를 작성할 때는 글꼴, 문단 모양 등을 유지해 주세요.</li>
+      <li>지원서 사진란에 최근 6개월 이내 사진을 첨부해 제출해 주세요.</li>
+    </ul>
+    <div class="ov-links"><a class="btn btn-line" href="#qualify">제자훈련 지원 자격</a><a class="btn btn-line" href="#apply">돌아가기</a></div>
+    <div class="mark ov-mark"><svg class="star" viewBox="-50 -50 100 100" aria-hidden="true"></svg><b class="brand"></b></div>
+  </div></div>
+</div>
+
+<div id="faq" class="ov doc" role="dialog" aria-modal="true" aria-label="자주 묻는 질문" aria-hidden="true">
+  <div class="pbar"><a href="#apply">← 돌아가기</a><nav class="pnav" aria-label="페이지 안내"><a href="#about">소개</a><a href="#voices">고백</a><a href="#gallery">공동체</a><a href="#recruit">모집 일정</a><a href="#qualify">지원 자격</a><a href="#documents">필요 서류</a><a href="#faq">FAQ</a><a href="#apply">지원</a></nav><button type="button" class="menu-btn" aria-label="메뉴 열기" aria-expanded="false" aria-controls="menuOv"><span></span><span></span><span></span></button></div>
+  <div class="pbody"><div class="dwrap">
+    <div class="lhead"><svg class="star" viewBox="-50 -50 100 100" aria-hidden="true"></svg><p class="cap">FAQ</p><h2>망설이게 하는<br>질문들에 답합니다.</h2></div>
+    <p class="notice center">여기에 없는 질문은 <a href="mailto:yoomin7598@sarang.org">yoomin7598@sarang.org</a>로 편하게 물어 주세요.</p>
+    <div class="faq-list">
+      <details><summary><b>Q01</b><span>성경 지식이 부족해도 지원할 수 있나요?</span></summary><p>네. 제자훈련은 이미 많이 아는 사람이 아니라 예수님을 더 알고 따르고 싶은 사람을 위한 과정입니다.</p></details>
+      <details><summary><b>Q02</b><span>신앙생활을 시작한 지 얼마 되지 않았는데 가능한가요?</span></summary><p>예수 그리스도께 대한 분명한 신앙고백이 있는 청년부 등록 청년이라면 지원할 수 있습니다. 다만 2026년 8월 30일까지 교육국에 등국했어야 하고, 큐티학교와 선택 학교 1개 이상을 이수해야 합니다. 학습·세례·입교를 받지 않았다면 교역자의 안내에 따라 받게 됩니다.</p></details>
+      <details><summary><b>Q03</b><span>나이나 결혼 제한이 있나요?</span></summary><p>1990년 1월 1일 이후 출생한 청년이 대상이며, 훈련 중 결혼 예정자는 지원할 수 없습니다. 장·단기 선교사후보생은 나이와 결혼 제한이 없습니다.</p></details>
+      <details><summary><b>Q04</b><span>대학부 리더로 섬겼는데 학교를 다 이수해야 하나요?</span></summary><p>아니요. 대학부 리더로 섬겼던 청년은 필수 학교인 큐티학교만 이수해도 지원할 수 있습니다.</p></details>
+      <details><summary><b>Q05</b><span>직장생활과 병행할 수 있나요?</span></summary><p>토요일 오전(9시–13시), 화요일 저녁·수요일 저녁(19시–22시 30분) 가운데 한 반으로 모이고, 과제는 하루에 2–3시간 정도씩 하도록 짜여 있습니다. 다만 지원 자격에 「리더로 파송되기까지 훈련에 우선순위를 두고 전적으로 헌신할 수 있는 청년」이 있는 만큼, 일정을 충분히 살펴보고 지원해 주세요.</p></details>
+      <details><summary><b>Q06</b><span>추천서를 받을 리더가 없으면 어떻게 하나요?</span></summary><p>현 텀(26년 하반기)과 전 텀(26년 상반기) GBS 리더에게 각 1부씩 받습니다. 리더 사임 등으로 받을 수 없다면 그 이전 리더의 추천서를 첨부하고, 그마저 어렵다면 전 리더 이름을 모두 적고 사유를 밝혀 주세요. 추천서는 리더가 직접 소속 국 교역자 이메일로 제출합니다.</p></details>
+      <details><summary><b>Q07</b><span>선발시험은 언제, 어떻게 보나요?</span></summary><p>선발시험은 2027년 1월 17일(주일) 오후 2시에 있습니다. 시험 범위와 장소는 <span class="ask">추후에 공지될 예정입니다.</span></p></details>
+      <details><summary><b>Q08</b><span>서류 외에 따로 제출할 것이 있나요?</span></summary><p>네. 1월 17일(주일)부터 29일(금)까지 교역자 인터뷰가 이어지고, 1월 24일(주일) 자정까지 큐티와 독후감(『길』)을 메일로 제출합니다.</p></details>
+      <details><summary><b>Q09</b><span>야근이나 출장으로 결석하면 어떻게 되나요?</span></summary><p>결석과 보충에 관한 기준은 훈련 교역자에게 별도로 문의해 주세요. 미리 알 수 있는 일정은 지원 전에 교역자와 상의해 주세요.</p></details>
+      <details><summary><b>Q10</b><span>수료 후 반드시 리더로 섬겨야 하나요?</span></summary><p>네. 제자훈련은 리더를 세우는 훈련입니다. 지원 자격에 「제자훈련 수료 후 청년부에서 리더로 최소 1년 6개월 이상 섬길 수 있는 청년」이 포함되어 있으며, 리더 서임은 청년부 교역자 사정회를 통해 최종 결정됩니다.</p></details>
+      <details><summary><b>Q11</b><span>이번에 지원하지 않으면 다음 기회는 언제인가요?</span></summary><p>이번 모집은 2027년 1월 16일(토) 자정에 마감됩니다. 다음 모집 시기는 <span class="ask">추후에 공지될 예정입니다.</span> 다만 미루는 사이 마음이 식기 쉽다는 것을 우리 모두 압니다. 고민이 된다면 지금 교역자와 먼저 이야기 나눠 보세요.</p></details>
+    </div>
+    <div class="ov-links"><a class="btn btn-line" href="#qualify">제자훈련 지원 자격</a><a class="btn btn-line" href="#apply">돌아가기</a></div>
+    <div class="mark ov-mark"><svg class="star" viewBox="-50 -50 100 100" aria-hidden="true"></svg><b class="brand"></b></div>
+  </div></div>
+</div>
+
+<div class="menu-ov" id="menuOv" aria-hidden="true">
+  <nav aria-label="전체 메뉴"><a href="#about">About<i>소개</i></a><a href="#voices">Testimony<i>고백</i></a><a href="#gallery">Community<i>공동체</i></a><a href="#recruit">Schedule<i>모집 일정</i></a><a href="#qualify">Qualification<i>지원 자격</i></a><a href="#documents">Documents<i>필요 서류</i></a><a href="#faq">FAQ<i>자주 묻는 질문</i></a><a href="#apply">Apply<i>지원</i></a></nav>
+</div>
+
+<dialog id="film" aria-label="CALLING U 영상">
+  <video id="filmV" playsinline controls controlslist="nodownload" loop preload="none"></video>
+  <button type="button" id="closeFilm">CLOSE</button>
+</dialog>
+
+<script>
+const SC=document.querySelector('main');   // 넘기는 것은 이 안쪽 화면(main) — 문서 자체는 스크롤하지 않음
+{
+/* ===== 운영 정보: 이 부분만 고치면 페이지 전체에 반영됩니다 ===== */
+const CONFIG={
+  brand:'CALLING U',                      // 기획안 표기 'CALLING YOU'로 바꾸려면 여기만 수정
+  open:'2026-12-27T00:00:00+09:00',        // 서류 접수 시작
+  deadline:'2027-01-17T00:00:00+09:00',    // 1월 16일(토) 자정 마감
+  schedule:[  // [제목, 날짜 표기, 시작, 끝(포함), 메모]
+    ['서류 접수','2026.12.27(주일) – 2027.1.16(토) 자정','2026-12-27','2027-01-16','GBS 리더에게 지원서 받기'],
+    ['선발시험','2027.1.17(주일) 오후 2시','2027-01-17','2027-01-17','시험 범위·장소는 공고에서 안내'],
+    ['교역자 인터뷰','2027.1.17(주일) – 1.29(금)','2027-01-17','2027-01-29','소속 국 교역자와 개별 일정'],
+    ['합격자 발표','2027.2.2(화)','2027-02-02','2027-02-02','개별 안내'],
+    ['오리엔테이션','2027.2.27(토) 오전 6시 30분','2027-02-27','2027-02-27','토비새 참석 이후 진행'],
+    ['훈련 시작','2027년 2월 말부터 32주','2027-02-28','2027-10-31','반별로 매주 모임']
+  ],
+  facts:[
+    ['모집 대상','청년부 등록 청년<br>1990년 1월 1일 이후 출생'],
+    ['훈련 시간','토요일 오전 9–13시<br>화·수요일 저녁 19–22시 30분 중 한 반'],
+    ['훈련 기간','2027년 2월 말부터 32주'],
+    ['제출 · 문의','<a href="mailto:yoomin7598@sarang.org">yoomin7598@sarang.org</a>']
+  ],
+  // 6p 훈련생 이야기: photo에 사진 주소(예: 'media/voices/kim.jpg')를 넣고 이름·기수·소감을 바꾸면 됩니다. photo가 비어 있으면 '사진' 자리가 보입니다.
+  voices:[
+    {photo:'',name:'이름',gen:'2026 제자훈련',quote:'훈련생의 소감이나 간증이 들어갈 자리입니다. 두세 문장 정도가 가장 잘 어울립니다.'},
+    {photo:'',name:'이름',gen:'2026 제자훈련',quote:'훈련생의 소감이나 간증이 들어갈 자리입니다. 두세 문장 정도가 가장 잘 어울립니다.'},
+    {photo:'',name:'이름',gen:'2026 제자훈련',quote:'훈련생의 소감이나 간증이 들어갈 자리입니다. 두세 문장 정도가 가장 잘 어울립니다.'}
+  ],
+  // 7p 활동 사진(YHM 갤러리 형태): 7p에는 아래 featured 번호의 사진만 보이고, 전체는 「전체 사진 보기」 화면(#photos)에서 봅니다.
+  // 사진 파일은 media/gallery/이름.jpg (긴 변 1400px). 이름은 확장자를 뺀 파일 이름입니다.
+  // photos = 「전체 사진 보기」 화면 순서, featured = 7p에 보이는 사진 순서 (x2~x4 = 제단화·calling 흰색·검정 — 7p에만)
+  photos:['g01','g02','g04','g05','g06','g07','g08','g09','g10','g13','g14','g15','g16','g17','g19','g20','g21','g22','g23','g24','g25','g26','g27','g28','g29','g30','g31','g32','g33','g34','g35','g37','g38','g39','g40','g41','g42','g43','g44','n1','n2','n3','n4','n5'],
+  featured:['g28','g16','x2','g27','n2','g10','n3','x4','n5','n1','g21','g37','g34','n4','g31','x3','g24','g40','g35'],
+};
+/* ================================================================ */
+const $=id=>document.getElementById(id);
+const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+
+// 브랜드 · 10각 별
+document.querySelectorAll('.brand').forEach(e=>e.textContent=CONFIG.brand);
+const pts=[...Array(20)].map((_,i)=>{const r=i%2?21:50,a=Math.PI*i/10-Math.PI/2;return (r*Math.cos(a)).toFixed(1)+','+(r*Math.sin(a)).toFixed(1)}).join(' ');
+document.querySelectorAll('svg.star').forEach(s=>s.innerHTML=`<polygon points="${pts}"/>`);
+
+// 머리줄: 첫 화면은 투명, 그다음부터는 바로 아래 섹션과 같은 배경색(경계선 없음)
+// 별 워드마크: 화면 맨 아래에 두고, 첫 화면과 바닥글에서는 숨김
+// 터치 기기: 화면 높이를 고정값으로 잡음. 앱 막대가 나와 조금 줄어들면 그대로 두고, 더 커지거나 화면을 돌리면 다시 잡음
+const TP=/Android|iPhone|iPad|iPod/i.test(navigator.userAgent)||(matchMedia('(pointer:coarse)').matches&&!/Windows/i.test(navigator.userAgent));   // 터치 되는 윈도우 PC는 PC 방식 그대로
+let VH=innerHeight,VW=innerWidth;
+const fixVH=()=>{if(!TP){VH=innerHeight;return}
+  if(innerWidth!==VW||innerHeight>VH||innerHeight<VH*.7){VW=innerWidth;VH=innerHeight}
+  document.documentElement.style.setProperty('--vh1',VH/100+'px')};
+if(TP)document.documentElement.classList.add('tp');
+fixVH();addEventListener('resize',fixVH);
+let anim=null;   // 터치 넘김 진행 중 표시
+const hdr=$('hdr'),hero=$('top'),dock=$('dock');
+const secAt=y=>{const el=document.elementsFromPoint(innerWidth/2,y).find(e=>e!==dock&&!dock.contains(e)&&!hdr.contains(e));return el&&el.closest('main>section,footer')};
+const bgOf=sec=>{let c=getComputedStyle(sec).backgroundColor;if(/rgba\(.*,\s*0\)$/.test(c))c=getComputedStyle(document.body).backgroundColor;return c};
+const isDark=c=>{const [r,g,b]=c.match(/[\d.]+/g).map(Number);return .299*r+.587*g+.114*b<140};
+// 사진 배경 섹션(data-land·data-port = "주소,가로,세로"): 섹션을 꽉 채우게 cover 배치(머리줄은 투명이라 사진이 그대로 비침)
+const PH=[...document.querySelectorAll('[data-land]')].map(el=>({el,g:null}));
+const layPh=()=>PH.forEach(P=>{const key=P.el.clientWidth+'x'+P.el.offsetHeight+matchMedia('(max-aspect-ratio: 4/5)').matches;if(P.key===key)return;P.key=key;const p=matchMedia('(max-aspect-ratio: 4/5)').matches,[src,iw,ih]=P.el.dataset[p?'port':'land'].split(',').map((v,i)=>i?+v:v);
+  const W=P.el.clientWidth,H=P.el.offsetHeight,hb=0,k=Math.max(W/iw,(H+hb)/ih),bw=iw*k,bh=ih*k,px=(W-bw)/2,py=(H+hb-bh)/2;
+  P.g={src,bw,bh,px,py,hb};P.el.style.backgroundImage=`url(${src})`;P.el.style.backgroundSize=`${bw}px ${bh}px`;P.el.style.backgroundPosition=`${px}px ${py-hb}px`});
+layPh();addEventListener('resize',layPh);
+// 머리줄은 스크롤이 '끝난 뒤'가 아니라 '시작하는 순간' 도착할 섹션 모습으로 바로 바뀜
+//  - 휠·키·메뉴 이동: 도착 위치(aimY)를 미리 알고 있으므로 그 위치 기준
+//  - 손가락·스크롤바로 내려갈 때: 화면 아래에 다음 섹션이 보이기 시작하면 그 섹션으로 (스냅으로 그곳에 멈춤)
+//  - 올라갈 때는 위 섹션이 곧바로 머리줄 밑에 오므로 지금 위치 기준
+let aimY=null,lastY=SC.scrollTop,moving=0,moveT=0;
+const SECS=()=>[...document.querySelectorAll('main>section,footer')];
+const docTop=el=>el.getBoundingClientRect().top+SC.scrollTop;
+const secAtDoc=y=>{let hit=null;for(const s of SECS()){const t=docTop(s);if(y>=t&&y<t+s.offsetHeight){hit=s;break}}return hit};
+const restOf=sec=>sec===hero?0:Math.max(0,docTop(sec));
+const finalY=()=>{
+  const max=SC.scrollHeight-SC.clientHeight;
+  if(aimY!=null)return Math.min(aimY,max);
+  if(moving>0){const live=secAtDoc(SC.scrollTop+hdr.offsetHeight+2),next=secAtDoc(SC.scrollTop+innerHeight-2);
+    if(next&&live&&next!==live&&next.tagName!=='FOOTER')return Math.min(restOf(next),max)}
+  return SC.scrollTop};
+const setHdr=()=>{
+  const fy=finalY(),hb=hdr.offsetHeight,sec=secAtDoc(fy+hb+2);
+  hdr.style.background='';
+  if(!sec||sec===hero){hdr.style.color=''}
+  else if(PH.some(P=>P.el===sec&&P.g)){   // 사진 배경 섹션: 도착했을 때의 사진 위치로 머리줄에 이어 붙임
+    const g=PH.find(P=>P.el===sec).g,top=docTop(sec)-fy-g.hb+g.py;
+    hdr.style.color='#fff'}
+  else{const c=bgOf(sec);hdr.style.color=isDark(c)?'#fff':'var(--ink)'}
+  const low=secAtDoc(fy+innerHeight-6),show=!!low&&low!==hero&&low.tagName!=='FOOTER'&&low.id!=='gallery'&&low.offsetHeight<=VH+2;   // 화면보다 긴 섹션(휴대폰의 모집 일정·지원 등)에서는 글자 위로 겹치지 않게 숨김
+  dock.classList.toggle('show',show);if(show)dock.classList.toggle('ink',!isDark(bgOf(low)))};
+const settle=()=>{if(anim)return;moving=0;aimY=null;lastY=SC.scrollTop;setHdr()};
+let hdrQ=0;
+SC.addEventListener('scroll',()=>{
+  const y=SC.scrollTop;if(y!==lastY)moving=y>lastY?1:-1;lastY=y;
+  clearTimeout(moveT);moveT=setTimeout(settle,180);   // scrollend 미지원 대비
+  if(!hdrQ)hdrQ=requestAnimationFrame(()=>{hdrQ=0;setHdr()})},{passive:true});   // 스크롤 이벤트마다가 아니라 화면 그릴 때 한 번
+SC.addEventListener('scrollend',()=>{clearTimeout(moveT);settle()});
+addEventListener('resize',setHdr);setHdr();
+// 메뉴·버튼의 #링크: 누르는 순간 도착할 섹션으로 머리줄 전환
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a||a.getAttribute('href')==='#photos')return;const h=a.getAttribute('href');if(h.length<2)return;const t=document.querySelector(h);
+  if(t&&t.closest('main,footer')){aimY=restOf(t);setHdr()}});
+
+// 배경 영상: 가로 화면은 16:9, 세로 화면은 9:16
+const bg=$('bg'),portrait=matchMedia('(max-aspect-ratio: 4/5)');
+const pick=()=>{const k=portrait.matches?'9x16':'16x9',s='media/hero-'+k+'.mp4';if(!bg.src.endsWith(s)){bg.poster=portrait.matches?'media/poster-9x16.jpg':'media/poster.jpg';bg.src=s;if(!reduce&&!paused)bg.play().catch(()=>{})}};
+let paused=reduce;
+portrait.addEventListener('change',pick);pick();
+const setPP=()=>{$('pp').setAttribute('aria-label',paused?'배경 영상 재생':'배경 영상 일시정지');
+  $('ppIcon').innerHTML=paused?'<path d="M2 1l7 4-7 4z"/>':'<rect x="1.5" y="1" width="2.4" height="8"/><rect x="6.1" y="1" width="2.4" height="8"/>'};
+$('pp').addEventListener('click',()=>{paused=!paused;paused?bg.pause():bg.play().catch(()=>{});setPP()});
+setPP();
+// 화면 밖이면 영상을 멈춰 배터리 절약 (아래 seen()에서 표지가 보이는지 직접 재서 처리)
+let heroVis=true;
+const heroVideo=v=>{if(v===heroVis)return;heroVis=v;if(paused)return;v?bg.play().catch(()=>{}):bg.pause()};
+
+// 영상 크게 보기
+const film=$('film'),fv=$('filmV');
+const closeF=()=>{fv.pause();film.close()};
+$('closeFilm').addEventListener('click',closeF);
+film.addEventListener('close',()=>fv.pause());
+
+// 6p 훈련생 이야기 · 7p 활동 사진
+const esc=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const STARPOLY=`<svg viewBox="-50 -50 100 100" aria-hidden="true"><polygon points="${pts}"/></svg>`;
+const empty=label=>`<div class="ph-empty">${STARPOLY}<span>${label}</span></div>`;
+$('voiceList').innerHTML=CONFIG.voices.map(v=>`<figure class="voice">
+  ${v.photo?`<div class="pic"><img src="${esc(v.photo)}" alt="${esc(v.name)}" loading="lazy" draggable="false"></div>`:`<div class="pic ph-empty">${STARPOLY}<span>사진</span></div>`}
+  <blockquote>${esc(v.quote)}</blockquote><figcaption><b>${esc(v.name)}</b><span>${esc(v.gen)}</span></figcaption></figure>`).join('');
+// 사진 크기(가로,세로): 불러오기 전에 칸 높이를 잡아 두어 3열 배치가 흔들리지 않게 함. 사진을 바꾸면 함께 고칠 것
+const DIM={n5:[1400,752],n4:[1400,1050],g01:[1400,1050],g02:[1050,1400],g04:[1400,1050],g05:[1400,1400],g06:[1400,1050],g07:[1400,1050],g08:[1050,1400],g09:[1400,1050],g10:[1050,1400],g13:[1400,1050],g14:[1050,1400],g15:[1400,788],g16:[1050,1400],g17:[1400,1050],g19:[1400,1050],g20:[1400,1050],g21:[1400,1048],g22:[1400,1050],g23:[1400,1050],g24:[1400,787],g25:[1400,787],g26:[1400,1050],g27:[1050,1400],g28:[1050,1400],g29:[788,1400],g30:[1280,960],g31:[1280,960],g32:[1279,710],g33:[960,1280],g34:[767,1279],g35:[1278,719],g37:[1280,1113],g38:[960,1280],g39:[720,1280],g40:[1279,801],g41:[1280,960],g42:[1280,960],g43:[1280,960],g44:[960,1280],n1:[1400,1050],n2:[1050,1400],n3:[1400,933],x2:[1400,933],x3:[1080,1080],x4:[1080,1080]};
+const PHOTOS=CONFIG.photos.map(k=>`media/gallery/${k}.jpg`);
+const FEAT=CONFIG.featured.map(k=>`media/gallery/${k}.jpg`);
+const LISTS={feat:FEAT,all:PHOTOS};
+const tile=(src,n,list)=>{const d=DIM[src.split('/').pop().replace('.jpg','')]||[4,3];return `<button type="button" class="gi" data-n="${n}" data-list="${list}" aria-label="사진 ${n+1}"><img src="${esc(src)}" width="${d[0]}" height="${d[1]}" alt="제자훈련 사진 ${n+1}" loading="lazy" decoding="async" draggable="false"></button>`};
+$('galleryGrid').innerHTML=FEAT.map((src,n)=>tile(src,n,'feat')).join('');
+// 따로 열리는 화면 3개: 전체 사진(#photos)·지원 자격(#qualify)·필요 서류(#documents)
+// 주소(#이름)로 열리고 뒤로 가기·링크 공유 가능, 「돌아가기」는 연 자리(갤러리·지원)로
+// 전체 메뉴 화면 열고 닫기
+const menuIsOpen=()=>document.documentElement.classList.contains('menu-open');
+function menu(on){document.documentElement.classList.toggle('menu-open',on);$('menuOv').setAttribute('aria-hidden',!on);
+  document.querySelectorAll('.menu-btn').forEach(b=>{b.setAttribute('aria-expanded',on);b.setAttribute('aria-label',on?'메뉴 닫기':'메뉴 열기')})}
+const ph=$('photos');
+const OVS={photos:ph,qualify:$('qualify'),documents:$('documents'),faq:$('faq')},BACK={photos:'gallery',qualify:'apply',documents:'apply',faq:'apply'};
+const ovOpen=()=>Object.values(OVS).some(o=>o.classList.contains('open'));
+const ovName=()=>Object.keys(OVS).find(k=>OVS[k].classList.contains('open'));
+const openOv=k=>{const o=OVS[k];
+  if(k==='photos'&&!$('allGrid').childElementCount)$('allGrid').innerHTML=PHOTOS.map((src,n)=>tile(src,n,'all')).join('');
+  o.querySelectorAll('svg.star').forEach(s=>{if(!s.firstChild)s.innerHTML=`<polygon points="${pts}"/>`});
+  o.querySelectorAll('.brand').forEach(e=>e.textContent=CONFIG.brand);
+  for(const [n,x] of Object.entries(OVS))if(n!==k&&x.classList.contains('open')){x.classList.remove('open');x.setAttribute('aria-hidden','true')}
+  menu(false);
+  document.documentElement.classList.add('ov-open');o.classList.add('open');o.setAttribute('aria-hidden','false');o.scrollTop=0;o.focus?.();requestAnimationFrame(seen)};
+const closeOv=()=>{document.documentElement.classList.remove('ov-open');for(const x of Object.values(OVS)){x.classList.remove('open');x.setAttribute('aria-hidden','true')}};
+const route=()=>{const k=location.hash.slice(1);if(OVS[k]){openOv(k);return}
+  if(!ovOpen())return;const was=ovName();closeOv();
+  // 돌아오면 그 섹션(전체 사진→공동체, 지원 자격·필요 서류·FAQ→지원) 맨 위 경계로 곧장
+  const sec=(k&&document.getElementById(k))||document.getElementById(BACK[was]);if(!sec)return;
+  const land=()=>{SC.scrollTo({top:Math.round(sec.getBoundingClientRect().top+SC.scrollTop),behavior:'instant'});aimY=null;setHdr();seen()};
+  land();requestAnimationFrame(land)};
+addEventListener('hashchange',route);addEventListener('popstate',route);route();
+// 화면 열기 링크: 본문 스크롤 위치는 그대로 두고 화면만 엶
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a)return;const k=a.getAttribute('href').slice(1);
+  if(!OVS[k]){   // 화면이 열린 채 본문 섹션 링크(돌아가기·메뉴)를 누르면: 화면을 닫고 그 섹션 맨 위로 바로
+    if(ovOpen()&&k&&document.getElementById(k)){e.preventDefault();try{history.replaceState(null,'','#'+k)}catch(_){}route()}
+    return}
+  e.preventDefault();
+  if(location.hash!=='#'+k){try{history.pushState(null,'','#'+k)}catch(_){location.hash=k;return}}route()});
+// 사진을 누르면(터치하면) 그 칸만 떠오르며 컬러로 — 다시 누르거나 다른 곳을 누르면 원래대로
+document.addEventListener('click',e=>{const b=e.target.closest('.gi');
+  document.querySelectorAll('.gi.act').forEach(x=>{if(x!==b)x.classList.remove('act')});
+  if(b)b.classList.toggle('act')});
+// 사진·영상 저장 막기: 우클릭(휴대폰은 길게 누르기) 메뉴와 끌어서 저장하기
+const GUARD='.gi,.pic,img,video,.hero,.photo,#gallery,#photos';
+for(const ev of ['contextmenu','dragstart'])document.addEventListener(ev,e=>{const t=e.target.closest?e.target:e.target.parentElement;if(t&&t.closest(GUARD)&&!t.closest('a'))e.preventDefault()},true);
+addEventListener('keydown',e=>{if(e.key!=='Escape')return;if(menuIsOpen())menu(false);else if(ovOpen())location.hash=BACK[ovName()]});
+// 좁은 화면 메뉴: 「메뉴」를 누르면 펼치고, 항목이나 바깥을 누르면 닫힘
+document.querySelectorAll('.menu-btn').forEach(b=>b.addEventListener('click',()=>menu(!menuIsOpen())));
+$('menuOv').querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>menu(false)));
+
+// 모집 일정 (오늘 기준 '진행 중'만 표시)
+const today=new Date(new Date().toLocaleString('en-US',{timeZone:'Asia/Seoul'}));today.setHours(0,0,0,0);
+const D=s=>{const d=new Date(s+'T00:00:00');return d};
+$('rail').innerHTML=CONFIG.schedule.map((s,i)=>{
+  const a=D(s[2]),b=D(s[3]);let cls='',st='';
+  if(b<today)cls='done';else if(a<=today)st='<span class="st now">진행 중</span>';
+  return `<li class="${cls}${st.includes('now')?' cur':''}"><span class="n">${String(i+1).padStart(2,'0')}</span><h3>${s[0]}<small>${s[4]}</small></h3><time>${s[1]}</time>${st||'<span></span>'}</li>`}).join('');
+$('facts').innerHTML=CONFIG.facts.map(f=>`<div><dt>${f[0]}</dt><dd>${f[1]}</dd></div>`).join('');
+
+// 마감 카운트다운
+const open=new Date(CONFIG.open),dl=new Date(CONFIG.deadline);
+const fmt=d=>`${d.getMonth()+1}월 ${d.getDate()}일`;
+const tick=()=>{
+  const now=new Date();
+  if(now<open){$('applyLead').textContent=`서류 접수는 ${fmt(open)}에 시작해 ${fmt(new Date(dl-1))} 자정에 마감합니다.`;draw(open-now,'접수 시작까지')}
+  else if(now<dl){$('applyLead').textContent=`서류 접수가 진행 중입니다. ${fmt(new Date(dl-1))} 자정에 마감합니다.`;draw(dl-now,'접수 마감까지')}
+  else{$('applyLead').textContent='2027 제자훈련 서류 접수가 마감되었습니다. 다음 모집은 소속 국 교역자에게 문의해 주세요.';$('dday').innerHTML='';$('dmsg').textContent='';clearInterval(timer)}
+};
+const draw=(ms,msg)=>{const s=Math.floor(ms/1000),u=[[Math.floor(s/86400),'Days'],[Math.floor(s%86400/3600),'Hours'],[Math.floor(s%3600/60),'Minutes'],[s%60,'Seconds']];
+  $('dday').innerHTML=u.map(x=>`<div><b>${String(x[0]).padStart(2,'0')}</b><span>${x[1]}</span></div>`).join('');$('dmsg').textContent=msg};
+tick();const timer=setInterval(tick,1000);
+
+// 스크롤하면 천천히 나타나기
+// '화면에 보이는지'는 IntersectionObserver 대신 페이지가 직접 위치를 재서 판단
+// (아티팩트처럼 다른 주소의 iframe 안에서는 IntersectionObserver가 바깥 화면 기준으로 계산되고 rootMargin도 무시되어 어긋남)
+//  - 표지·검은 섹션(.hero,.fx): 60% 이상 보이면 문장 페이드인 시작, 15% 아래로 떠나면 초기화(다시 오면 처음부터)
+//    화면보다 긴 섹션(갤러리)은 '섹션 높이와 화면 높이 중 작은 쪽' 대비 보이는 비율
+//  - 갤러리 사진(.gi): 화면 위쪽 65%(전체 사진 화면은 75%) 안에 칸의 20% 이상 들어오면 페이드인, 벗어나면 숨김
+//  - 「전체 사진 보기」 버튼: 화면에 조금이라도 들어오면 페이드인
+//  - .reveal: 15% 보이면 한 번 나타남
+const FXS=[...document.querySelectorAll('.hero,.fx')],RVS=[...document.querySelectorAll('.reveal')];
+const inBand=(r,top,bot)=>Math.max(0,Math.min(r.bottom,bot)-Math.max(r.top,top));
+let seenQ=0;
+function seen(){seenQ=0;const H=innerHeight;
+  {const r=hero.getBoundingClientRect();heroVideo(inBand(r,hdr.offsetHeight,H)>0)}
+  for(const el of FXS){const r=el.getBoundingClientRect(),v=inBand(r,0,H)/Math.max(1,Math.min(r.height,H));
+    if(v>=.6){if(!el.classList.contains('on')){el.classList.add('on');el._onAt=performance.now()}}else if(v<.15)el.classList.remove('on')}
+  for(const el of RVS)if(!el.classList.contains('on')){const r=el.getBoundingClientRect();if(inBand(r,0,H)>=Math.min(r.height,H)*.15)el.classList.add('on')}
+  {const g=$('gallery'),ready=g.classList.contains('on')&&performance.now()-g._onAt>=2400;   // 제목이 떠오른 뒤(약 2.4초)부터 사진
+   for(const el of document.querySelectorAll('#galleryGrid .gi')){const r=el.getBoundingClientRect();el.classList.toggle('show',ready&&r.height>0&&inBand(r,0,H*.65)>=r.height*.2)}}
+  for(const el of document.querySelectorAll('.gmore')){const r=el.getBoundingClientRect();el.classList.toggle('show',r.height>0&&inBand(r,0,H)>0)}
+  if(ph.classList.contains('open')){const pr=ph.getBoundingClientRect(),pb=pr.top+pr.height*.75;
+    for(const el of ph.querySelectorAll('.gi')){const r=el.getBoundingClientRect();el.classList.toggle('show',r.height>0&&inBand(r,pr.top,pb)>=r.height*.2)}}}
+const seeSoon=()=>{if(!seenQ)seenQ=requestAnimationFrame(seen)};
+SC.addEventListener('scroll',seeSoon,{passive:true});ph.addEventListener('scroll',seeSoon,{passive:true});
+addEventListener('resize',seeSoon);addEventListener('load',seeSoon);addEventListener('pageshow',seeSoon);
+document.addEventListener('visibilitychange',seeSoon);document.addEventListener('load',seeSoon,true);   // 사진이 불러와져 칸 높이가 바뀔 때도
+seen();setInterval(seen,500);   // 스크롤 이벤트가 오지 않는 환경(바깥 화면에서 스크롤 등)에서도 맞도록
+
+// 한 칸씩 스크롤 (마우스 휠·트랙패드·PageUp/Down·스페이스)
+// 섹션 경계로 넘기고, 화면보다 긴 섹션은 한 화면씩 넘긴 뒤 경계에 120px 안으로 다가가면 바로 경계로 붙임
+{
+  let lock=false,unlockT=0,lastWheel=0,lastAbs=0,tgt=null,lastDir=0;
+  const BAR=()=>0;   // 머리줄이 투명 → 섹션은 화면 맨 위에 맞춤
+  const tops=()=>{
+    const max=SC.scrollHeight-SC.clientHeight,b=BAR();
+    const t=[];[...document.querySelectorAll('main>section')].forEach(s=>{const top=Math.round(s.getBoundingClientRect().top+SC.scrollTop),st=Math.max(0,top-(s.classList.contains('hero')?0:b));
+      t.push(st);if(s.offsetHeight>innerHeight+40)t.push(Math.round(top+s.offsetHeight-innerHeight))});
+    t.push(max);return [...new Set(t.map(v=>Math.min(v,max)))].sort((a,c)=>a-c);
+  };
+  const release=()=>{clearTimeout(unlockT);unlockT=setTimeout(()=>{lock=false;tgt=null},60)};
+  SC.addEventListener('scrollend',()=>{if(lock)release()});
+  SC.addEventListener('scroll',()=>{if(lock&&tgt!=null&&Math.abs(SC.scrollTop-tgt)<2)release()},{passive:true});   // scrollend 없는 브라우저(사파리 등)도 도착하면 바로 풀림
+  const go=dir=>{
+    if(TP){if(!(anim&&dir===aDir))goT(dir);return}   // 태블릿에 마우스·키보드를 연결한 경우도 터치와 같은 경계로
+    document.documentElement.classList.add('wheel');   // 마우스로 넘기면 CSS 스냅은 끔(터치는 스냅 유지)
+    const cur=tgt??SC.scrollTop,T=tops(),step=innerHeight-BAR()-40;
+    let target;
+    if(dir>0){const n=T.find(v=>v>cur+2);if(n==null)return;target=(n-(cur+step)<120)?n:cur+step}
+    else{const p=[...T].reverse().find(v=>v<cur-2);if(p==null)return;target=((cur-step)-p<120)?p:cur-step}
+    lock=true;tgt=target;lastDir=dir;clearTimeout(unlockT);
+    aimY=target;setHdr();
+    SC.scrollTo({top:target,behavior:reduce?'auto':'smooth'});
+    unlockT=setTimeout(()=>{lock=false;tgt=null},reduce?150:950);   // scrollend 미지원 브라우저 대비(넘김 시간보다 조금 길게)
+  };
+  addEventListener('wheel',e=>{
+    if(e.ctrlKey||film.open||ovOpen()||menuIsOpen())return;                       // 확대·축소, 영상 크게 보기 중
+    if(Math.abs(e.deltaX)>Math.abs(e.deltaY))return;      // 모집 일정 가로 넘기기
+    e.preventDefault();
+    const now=performance.now(),gap=now-lastWheel,a=Math.abs(e.deltaY),prev=lastAbs;lastWheel=now;lastAbs=a;
+    if(a<4)return;
+    if(lock){if(Math.sign(e.deltaY)!==lastDir&&gap>=200)go(Math.sign(e.deltaY));return}   // 넘어가는 도중 반대로 굴리면 바로 되돌림
+    // 같은 손동작(이벤트 간격 200ms 미만)에서 이어지는 관성은 무시 — 새로 세게 미는 경우(세기가 갑자기 커짐)만 새 동작으로 봄
+    const notch=e.deltaMode!==0||(a>=100&&Math.abs(a-prev)<1);   // 마우스 휠 눈금(세기가 늘 같음)은 도착한 뒤 바로 다음 칸
+    if(gap<200&&!notch&&!(a>prev*1.8&&a>24))return;
+    go(Math.sign(e.deltaY));
+  },{passive:false});
+  addEventListener('keydown',e=>{
+    const el=e.target,tag=el.tagName;
+    if(film.open||ovOpen()||menuIsOpen()||e.altKey||e.ctrlKey||e.metaKey||/INPUT|TEXTAREA|SELECT/.test(tag)||el.isContentEditable)return;
+    const k=e.key;let d=0;
+    if(k==='PageDown'||(k===' '&&!e.shiftKey&&tag!=='BUTTON'&&tag!=='A'))d=1;
+    else if(k==='PageUp'||(k===' '&&e.shiftKey&&tag!=='BUTTON'))d=-1;
+    if(!d)return;
+    e.preventDefault();if(!lock)go(d);
+  });
+  // 터치(휴대폰·태블릿): 손가락을 떼는 순간 한 칸 넘김.
+  // 위치를 '몇 px'이 아니라 '몇 번째 섹션의 몇 번째 화면'(pos)으로 기억 → 넘어가는 도중 화면 높이가 바뀌어도 도착점을 매번 다시 계산해 정확히 맞춤
+  const secs=[...document.querySelectorAll('main>section')];
+  const endOf=s=>s.offsetHeight>VH+40?s.offsetHeight-SC.clientHeight:0;                        // 화면보다 긴 섹션만 안에서 나눠 봄
+  const pages=s=>{const e=endOf(s);return e?Math.max(1,Math.ceil((e-119)/(SC.clientHeight-40))):0};   // 맨 위 다음에 몇 번 더 넘기는지(간격은 고르게)
+  const yOf=p=>{const s=secs[p.i],n=pages(s);return Math.round(s.offsetTop+(n?endOf(s)*Math.min(p.k,n)/n:0))};
+  const near=()=>{let best=null,d=1e9;secs.forEach((s,i)=>{for(let k=0;k<=pages(s);k++){const v=Math.abs(yOf({i,k})-SC.scrollTop);if(v<d){d=v;best={i,k}}}});return best};
+  let pos=near(),aDir=0;
+  const put=y=>SC.scrollTo({top:y,behavior:'instant'});
+  const pin=()=>{if(!TP||anim)return;const y=yOf(pos);if(Math.abs(SC.scrollTop-y)>1)put(y)};
+  const glide=(to,dir)=>{
+    if(anim)cancelAnimationFrame(anim.id);
+    pos=to;aDir=dir;const from=SC.scrollTop,A=anim={t0:performance.now(),id:0},ms=reduce?1:620;
+    aimY=yOf(pos);setHdr();
+    const step=now=>{if(anim!==A)return;
+      const t=Math.min(1,Math.max(0,(now-A.t0)/ms)),e=1-Math.pow(1-t,3),y=yOf(pos);aimY=y;
+      put(from+(y-from)*e);
+      if(t<1)A.id=requestAnimationFrame(step);else{anim=null;put(yOf(pos));settle();seeSoon()}};
+    A.id=requestAnimationFrame(step)};
+  const goT=dir=>{
+    const n=pages(secs[pos.i]);let to;
+    if(dir>0)to=pos.k<n?{i:pos.i,k:pos.k+1}:pos.i<secs.length-1?{i:pos.i+1,k:0}:null;
+    else to=pos.k>0?{i:pos.i,k:Math.min(pos.k,n)-1}:pos.i>0?{i:pos.i-1,k:pages(secs[pos.i-1])}:null;
+    if(to)glide(to,dir)};
+  if(TP){
+    // 막대가 나타나거나 사라질 때, 사진·글꼴이 들어와 높이가 바뀔 때: 보던 자리에 그대로 붙잡아 둠
+    addEventListener('resize',pin);if(window.visualViewport)visualViewport.addEventListener('resize',pin);
+    if(window.ResizeObserver){const ro=new ResizeObserver(pin);secs.forEach(s=>ro.observe(s))}
+    // 메뉴 이동·돌아가기 등으로 다른 곳에 도착했으면 그 자리를 기억하고, 어중간한 곳이면 가까운 경계로 맞춤
+    let syncT=0;SC.addEventListener('scroll',()=>{if(anim)return;clearTimeout(syncT);syncT=setTimeout(()=>{if(anim)return;const p=near();if(Math.abs(yOf(p)-SC.scrollTop)>2)glide(p,0);else pos=p},160)},{passive:true});
+    addEventListener('pageshow',()=>{fixVH();pin()});
+    document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a||e.defaultPrevented)return;
+      const i=secs.findIndex(s=>s.id===a.getAttribute('href').slice(1));if(i<0)return;
+      e.preventDefault();try{history.replaceState(null,'','#'+secs[i].id)}catch(_){}glide({i,k:0},0)});
+  }
+  const touchOff=()=>film.open||ovOpen()||menuIsOpen();
+  let tY=0,tX=0,tAt=0,lY=0,tMode=null,inCards=false;
+  addEventListener('touchstart',e=>{
+    if(e.touches.length!==1){tMode='off';return}
+    document.documentElement.classList.add('touchpage');
+    tY=lY=e.touches[0].clientY;tX=e.touches[0].clientX;tAt=performance.now();tMode=touchOff()?'off':null;inCards=!!e.target.closest?.('.voices');
+  },{passive:true});
+  addEventListener('touchmove',e=>{
+    if(tMode==='off'||tMode==='x'||e.touches.length!==1)return;
+    lY=e.touches[0].clientY;
+    const dy=Math.abs(tY-lY),dx=Math.abs(tX-e.touches[0].clientX);
+    if(!tMode){
+      if(inCards&&Math.max(dx,dy)<5)return;                   // 고백 카드 위에서는 가로인지 세로인지 조금 더 보고 정함
+      tMode=inCards&&dx>dy?'x':'page';if(tMode==='x')return}
+    if(e.cancelable)e.preventDefault();                       // 화면이 손가락을 따라 움직이지 않게
+  },{passive:false});
+  const lift=cancelled=>{
+    const m=tMode;tMode='off';if(m!=='page'||touchOff())return;
+    const dy=tY-lY,quick=performance.now()-tAt<700;
+    if(Math.abs(dy)<(cancelled?24:quick?36:60))return;
+    const dir=dy>0?1:-1;
+    if(!TP){if(!(lock&&dir===lastDir))go(dir);return}          // 터치 되는 노트북
+    if(anim&&dir===aDir&&performance.now()-anim.t0<320)return; // 거의 동시에 두 번 쓸린 것은 한 칸으로
+    goT(dir)};                                                // 반대 방향이면 넘어가던 중이라도 곧장 방향을 바꿈
+  addEventListener('touchend',e=>{if(e.changedTouches[0]&&tMode==='page')lY=e.changedTouches[0].clientY;lift(false)},{passive:true});
+  addEventListener('touchcancel',()=>lift(true),{passive:true});   // 앱 막대가 끼어들어 손짓이 끊겨도, 이미 쓸어 올린 만큼은 넘김으로 받음
+}
+}
+</script>
+</body>
+</html>
