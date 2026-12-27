@@ -410,7 +410,7 @@ dialog button{position:fixed;top:18px;right:22px;color:#fff;font-size:12px;lette
   .cue,.scroll-hint{display:none}
   .steps{grid-template-columns:1fr}
   /* 휴대폰: 한 명씩 한 화면에. 옆으로 밀거나 화살표로 넘기고, 끝에서는 처음으로 돌아감. 소감은 문장 단위로 들어가는 만큼만 보임(fitVoices) */
-  #voices{display:block;height:100vh;min-height:600px}html.tp #voices{height:calc(var(--vh1)*100)}
+  #voices{display:block;height:100vh;min-height:600px;padding-bottom:22px!important}html.tp #voices{height:calc(var(--vh1)*100)}
   #voices>.wrap{display:flex;flex-direction:column;height:100%}
   #voices .lhead .star{margin-bottom:8px}#voices .lhead h2{margin-top:8px;line-height:1.35}
   .voices{--side:18px;flex:1;min-height:0;display:flex;gap:0;margin:16px calc(var(--side)*-1) 0;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;scrollbar-width:none}
@@ -746,7 +746,7 @@ const setHdr=()=>{
     const g=PH.find(P=>P.el===sec).g,top=docTop(sec)-fy-g.hb+g.py;
     hdr.style.color='#fff'}
   else{const c=bgOf(sec);hdr.style.color=isDark(c)?'#fff':'var(--ink)'}
-  const low=secAtDoc(fy+innerHeight-6),show=!!low&&low!==hero&&low.tagName!=='FOOTER'&&low.id!=='gallery'&&low.offsetHeight<=VH+2;   // 화면보다 긴 섹션(휴대폰의 모집 일정·지원 등)에서는 글자 위로 겹치지 않게 숨김
+  const low=secAtDoc(fy+innerHeight-6),show=!!low&&low!==hero&&low.tagName!=='FOOTER'&&low.id!=='gallery'&&!(low.id==='voices'&&innerWidth<=600)&&low.offsetHeight<=VH+2;   // 화면보다 긴 섹션(휴대폰의 모집 일정·지원 등)에서는 글자 위로 겹치지 않게 숨김
   dock.classList.toggle('show',show);if(show)dock.classList.toggle('ink',!isDark(bgOf(low)))};
 const settle=()=>{if(anim)return;moving=0;aimY=null;lastY=SC.scrollTop;setHdr()};
 let hdrQ=0;
