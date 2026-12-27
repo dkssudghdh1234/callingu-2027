@@ -419,7 +419,8 @@ dialog button{position:fixed;top:18px;right:22px;color:#fff;font-size:12px;lette
   .voice .pic{flex:none;width:auto;height:52%;aspect-ratio:3/4}
   .voice .vt{flex:1;min-height:0;width:100%;align-items:center;text-align:center}
   .voice blockquote{margin-top:18px;padding-top:15px;font-size:14.5px;line-height:1.7}
-  .voice blockquote p{display:block;overflow:visible;word-break:keep-all;text-wrap:pretty}
+  .voice blockquote p{display:block;overflow:visible}
+  .voice blockquote p,.story blockquote{text-align:justify;word-break:normal;overflow-wrap:break-word;text-wrap:pretty}   /* 양쪽 정렬: 어절 단위로만 줄을 바꾸면 사이가 크게 벌어져 글자 단위로 줄바꿈 */
   .voice .more{flex:none;margin-top:8px;font-size:13px}
   .vnav{flex:none;display:flex;align-items:center;justify-content:center;gap:14px;height:44px;color:var(--ink)}
   .vnav button{width:44px;height:44px;display:grid;place-items:center}
