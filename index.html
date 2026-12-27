@@ -340,7 +340,7 @@ html.tp #about>*{top:calc(var(--vh1)*-10)}
   #voices .lhead h2{font-size:clamp(22px,2.4vw,30px);margin-top:8px;line-height:1.35}
   .voices{margin-top:16px}
   .night{padding-bottom:calc(clamp(14px,2.4vh,24px) + 52px)}
-  .voice .pic{max-height:22vh}
+  .voice .pic,.voice .pic.ph-empty{width:auto;max-width:100%;height:25vh;max-height:none;aspect-ratio:3/2;align-self:flex-start}   /* 얼굴이 잘리지 않게 칸을 납작하게 하지 않고 폭을 줄임 */
   .voice blockquote{margin-top:14px;padding-top:14px;font-size:14px;line-height:1.7}
   .voice figcaption{margin-top:8px}
   .rhead h2{font-size:clamp(24px,2.6vw,32px);margin-top:8px}
@@ -392,6 +392,14 @@ dialog button{position:fixed;top:18px;right:22px;color:#fff;font-size:12px;lette
   .steps li{padding:18px 0}
   .facts{grid-template-columns:1fr}
   .facts div+div{padding-left:0;border-left:0}
+}
+/* 세로가 짧은 휴대폰(앱 안 브라우저 포함): 고백 카드를 한 화면에 */
+@media (max-width:820px) and (max-height:720px){
+  #voices .lhead .star{margin-bottom:6px}#voices .lhead h2{margin-top:8px;line-height:1.35}
+  .voices{margin-top:16px}
+  .voice .pic,.voice .pic.ph-empty{width:auto;max-width:100%;height:25vh;max-height:none;aspect-ratio:3/2;align-self:flex-start}
+  .voice blockquote{margin-top:14px;padding-top:14px;font-size:14px;line-height:1.7}
+  .voice figcaption{margin-top:8px}
 }
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition:none!important}
@@ -613,9 +621,9 @@ const CONFIG={
     ['훈련 기간','2027년 2월 말부터 32주'],
     ['제출 · 문의','<a href="mailto:yoomin7598@sarang.org">yoomin7598@sarang.org</a>']
   ],
-  // 6p 훈련생 이야기: photo에 사진 주소(예: 'media/voices/kim.jpg')를 넣고 이름·기수·소감을 바꾸면 됩니다. photo가 비어 있으면 '사진' 자리가 보입니다.
+  // 6p 훈련생 이야기: photo에 사진 주소(예: 'media/voices/kim.jpg')를 넣고 이름·기수·소감을 바꾸면 됩니다. photo가 비어 있으면 '사진' 자리가 보입니다. pos는 사진에서 보일 위치(가로 세로), 이름·기수를 비우면 그 줄은 숨겨집니다.
   voices:[
-    {photo:'',name:'이름',gen:'2026 제자훈련',quote:'훈련생의 소감이나 간증이 들어갈 자리입니다. 두세 문장 정도가 가장 잘 어울립니다.'},
+    {photo:'media/voices/v1.jpg',pos:'50% 24%',name:'',gen:'',quote:'제자훈련을 통해 어떤 상황에서도 주님을 신뢰하는 법을 배웠습니다. 훈련을 받으며 마음이 흔들릴 때도 있었지만, 기도 속에서 주님이 함께하신다는 위로를 얻었어요. 그 경험은 어려운 상황을 마주할 때도 주님을 의지하는 힘이 되었습니다.'},
     {photo:'',name:'이름',gen:'2026 제자훈련',quote:'훈련생의 소감이나 간증이 들어갈 자리입니다. 두세 문장 정도가 가장 잘 어울립니다.'},
     {photo:'',name:'이름',gen:'2026 제자훈련',quote:'훈련생의 소감이나 간증이 들어갈 자리입니다. 두세 문장 정도가 가장 잘 어울립니다.'}
   ],
@@ -716,8 +724,8 @@ const esc=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;',
 const STARPOLY=`<svg viewBox="-50 -50 100 100" aria-hidden="true"><polygon points="${pts}"/></svg>`;
 const empty=label=>`<div class="ph-empty">${STARPOLY}<span>${label}</span></div>`;
 $('voiceList').innerHTML=CONFIG.voices.map(v=>`<figure class="voice">
-  ${v.photo?`<div class="pic"><img src="${esc(v.photo)}" alt="${esc(v.name)}" loading="lazy" draggable="false"></div>`:`<div class="pic ph-empty">${STARPOLY}<span>사진</span></div>`}
-  <blockquote>${esc(v.quote)}</blockquote><figcaption><b>${esc(v.name)}</b><span>${esc(v.gen)}</span></figcaption></figure>`).join('');
+  ${v.photo?`<div class="pic"><img src="${esc(v.photo)}" alt="${esc(v.name||'제자훈련생')}"${v.pos?` style="object-position:${esc(v.pos)}"`:''} loading="lazy" draggable="false"></div>`:`<div class="pic ph-empty">${STARPOLY}<span>사진</span></div>`}
+  <blockquote>${esc(v.quote)}</blockquote>${v.name||v.gen?`<figcaption><b>${esc(v.name)}</b><span>${esc(v.gen)}</span></figcaption>`:''}</figure>`).join('');
 // 사진 크기(가로,세로): 불러오기 전에 칸 높이를 잡아 두어 3열 배치가 흔들리지 않게 함. 사진을 바꾸면 함께 고칠 것
 const DIM={n5:[1400,752],n4:[1400,1050],g01:[1400,1050],g02:[1050,1400],g04:[1400,1050],g05:[1400,1400],g06:[1400,1050],g07:[1400,1050],g08:[1050,1400],g09:[1400,1050],g10:[1050,1400],g13:[1400,1050],g14:[1050,1400],g15:[1400,788],g16:[1050,1400],g17:[1400,1050],g19:[1400,1050],g20:[1400,1050],g21:[1400,1048],g22:[1400,1050],g23:[1400,1050],g24:[1400,787],g25:[1400,787],g26:[1400,1050],g27:[1050,1400],g28:[1050,1400],g29:[788,1400],g30:[1280,960],g31:[1280,960],g32:[1279,710],g33:[960,1280],g34:[767,1279],g35:[1278,719],g37:[1280,1113],g38:[960,1280],g39:[720,1280],g40:[1279,801],g41:[1280,960],g42:[1280,960],g43:[1280,960],g44:[960,1280],n1:[1400,1050],n2:[1050,1400],n3:[1400,933],x2:[1400,933],x3:[1080,1080],x4:[1080,1080]};
 const PHOTOS=CONFIG.photos.map(k=>`media/gallery/${k}.jpg`);
