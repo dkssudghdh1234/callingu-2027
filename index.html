@@ -244,29 +244,31 @@ html.ov-open{overflow:hidden}
 .months button[aria-pressed=true]{background:var(--deep);color:#fff}
 #calBody>*{animation:calIn .4s ease both}
 @keyframes calIn{from{opacity:0}}
-#schedule .index{display:flex;justify-content:center;gap:20px;margin:clamp(6px,1.1vh,10px) 0 clamp(3px,.7vh,6px);font-size:12px;color:var(--deep)}
-#schedule .index span{display:flex;align-items:center;gap:7px}
-#schedule .index i{width:18px;height:5px;border-radius:4px;background:#AE8059}#schedule .index i.int{background:#929CC2}#schedule .index i.dot{width:6px;height:6px;border-radius:50%;background:var(--deep)}
-.week{--k:434px;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));text-align:center}
+#schedule .index{display:flex;justify-content:center;gap:22px;min-height:18px;margin:clamp(8px,1.5vh,14px) 0 clamp(5px,1vh,10px);font-size:12px;line-height:18px;color:var(--mute)}
+#schedule .index span{display:flex;align-items:center;gap:8px}
+#schedule .index i{width:22px;height:10px;border-radius:5px;background:var(--reg)}#schedule .index i.int{background:var(--int)}
+/* 기간은 날짜 뒤에 깔리는 옅은 띠(--reg 서류 접수, --int 인터뷰), 주요 일정은 굵은 숫자와 작은 글자 */
+.week{--reg:#E9DCC9;--int:#DADEEC;--k:434px;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));text-align:center}
+#schedule .index{--reg:#E9DCC9;--int:#DADEEC}
 .week[data-n="0"]{--k:472px}.week[data-n="4"]{--k:474px}
 @media (min-width:821px) and (max-height:800px){.week[data-n="4"]{--k:410px}.week[data-n="4"]+.summary{display:grid;grid-template-columns:1fr 1fr;column-gap:28px;font-size:14px}.week[data-n="4"]+.summary p{grid-template-columns:9em minmax(0,1fr)}}
-.week small{font-size:12px;line-height:18px;color:var(--mute)}
-.week .day{min-height:clamp(28px,calc((100vh - var(--k))/var(--rows)),56px);padding-top:2px;color:var(--deep);font-variant-numeric:tabular-nums}
-.week em{display:block;width:22px;margin:0 auto;font-style:normal;font-size:14px;line-height:20px}
-.week .reg:not(.key) em{color:#744C2D}.week .key em{font-weight:700}
-.week em[aria-current]{border-radius:50%;height:20px;width:20px;background:var(--deep);color:#fff!important;font-size:12.5px;font-weight:700}
-.week .day i{display:block;height:4px;margin-top:1px}
-.week .reg i{background:#AE8059}.week .int i{background:#929CC2}
-.week .start i,.week>:nth-child(7n+1) i{border-radius:4px 0 0 4px}.week .end i,.week>:nth-child(7n) i{border-radius:0 4px 4px 0}
-.week strong{display:block;margin:1px 0 3px;font-size:clamp(10px,2.65vw,12.5px);font-weight:600;line-height:1.15;letter-spacing:-.045em;white-space:nowrap}
-.week strong::before{content:"";display:inline-block;width:4px;height:4px;margin:0 2px 2px 0;border-radius:50%;background:var(--deep);vertical-align:middle}
+.week small{font-size:12px;line-height:20px;color:var(--mute)}
+.week .day{position:relative;min-height:clamp(28px,calc((100vh - var(--k))/var(--rows)),56px);color:var(--ink);font-variant-numeric:tabular-nums}
+.week em{position:relative;z-index:1;display:block;width:24px;height:24px;margin:0 auto;border-radius:50%;font-style:normal;font-size:14px;line-height:24px}
+.week .key em{font-weight:700;color:var(--deep)}
+.week em[aria-current]{background:var(--deep);color:#fff!important;font-weight:700}
+.week .day i{position:absolute;left:0;right:-1px;top:0;height:24px}
+.week .reg i{background:var(--reg)}.week .int i{background:var(--int)}
+.week .start i,.week>:nth-child(7n+1) i{border-top-left-radius:12px;border-bottom-left-radius:12px}.week .end i,.week>:nth-child(7n) i{border-top-right-radius:12px;border-bottom-right-radius:12px}
+.week .start i{left:calc(50% - 16px)}.week .end i{right:calc(50% - 16px)}.week>:nth-child(7n):not(.end) i{right:0}
+.week strong{position:relative;display:block;margin:2px 0 3px;font-size:clamp(10px,2.65vw,12px);font-weight:600;line-height:1.15;letter-spacing:-.04em;white-space:nowrap;color:var(--deep)}
 .summary{margin-top:clamp(4px,1vh,12px);font-size:14.5px;line-height:1.45}
 .summary p{display:grid;grid-template-columns:11.4em minmax(0,1fr);gap:8px;padding:clamp(4px,.85vh,8px) 0;border-top:1px solid rgba(9,14,64,.1)}
 .summary p b{font-weight:600;color:var(--deep);letter-spacing:-.03em;white-space:nowrap}
 .summary p span,.summary dd{word-break:keep-all;text-wrap:pretty}
-.summary dl{display:grid;gap:clamp(4px,.9vh,9px);margin:4px 0 0 5px;padding-left:14px;border-left:2px solid #B89571;font-size:13.5px}
-.summary dl div{display:grid;grid-template-columns:5.3em minmax(0,1fr);gap:8px}
-.summary dt{font-weight:600;color:#715238}
+.summary dl{display:grid;gap:clamp(4px,.9vh,9px);margin-top:4px;font-size:14px}
+.summary dl div{display:grid;grid-template-columns:5.6em minmax(0,1fr);gap:8px}
+.summary dt{font-weight:600;color:var(--taupe-d)}
 
 /* 지원 */
 #apply{background:var(--sand);text-align:center;padding:clamp(32px,4vw,64px) 24px clamp(80px,8vw,104px)}
@@ -593,7 +595,7 @@ dialog button{position:fixed;top:18px;right:22px;color:#fff;font-size:12px;lette
       <li><b>02</b><div><p>리더 추천서 작성을 현 텀 GBS 리더와 전 텀 GBS 리더에게 의뢰합니다.</p></div></li>
       <li><b>03</b><div><p>작성한 지원서를 워드 파일로 각 국 교역자 E-mail로 제출합니다.</p><small>학교 수료증 사본도 함께 제출합니다.</small></div></li>
       <li><b>04</b><div><p>리더 추천서는 각 리더가 각 국 교역자 E-mail로 제출합니다.</p></div></li>
-      <li><b>05</b><div><p>지원서와 추천서 모두 <strong>2027년 1월 16일(토) 자정</strong>까지 제출해 주세요.</p><small>제출 기한을 꼭 지켜 주시기 바랍니다.</small></div></li>
+      <li><b>05</b><div><p>지원서와 추천서 모두 <strong>2027년 1월 16일(토) 23:59</strong>까지 제출해 주세요.</p><small>제출 기한을 꼭 지켜 주시기 바랍니다.</small></div></li>
     </ol>
     <p class="notice">청년1국 제출 · 문의 <a href="mailto:yoomin7598@sarang.org">yoomin7598@sarang.org</a></p>
     <ul class="marks">
@@ -627,10 +629,10 @@ dialog button{position:fixed;top:18px;right:22px;color:#fff;font-size:12px;lette
       <details><summary><b>Q05</b><span>직장생활과 병행할 수 있나요?</span></summary><p>토요일 오전(9시–13시), 화요일 저녁·수요일 저녁(19시–22시 30분) 가운데 한 반으로 모이고, 과제는 하루에 2–3시간 정도씩 하도록 짜여 있습니다. 다만 지원 자격에 「리더로 파송되기까지 훈련에 우선순위를 두고 전적으로 헌신할 수 있는 청년」이 있는 만큼, 일정을 충분히 살펴보고 지원해 주세요.</p></details>
       <details><summary><b>Q06</b><span>추천서를 받을 리더가 없으면 어떻게 하나요?</span></summary><p>현 텀(26년 하반기)과 전 텀(26년 상반기) GBS 리더에게 각 1부씩 받습니다. 리더 사임 등으로 받을 수 없다면 그 이전 리더의 추천서를 첨부하고, 그마저 어렵다면 전 리더 이름을 모두 적고 사유를 밝혀 주세요. 추천서는 리더가 직접 소속 국 교역자 이메일로 제출합니다.</p></details>
       <details><summary><b>Q07</b><span>선발시험은 언제, 어떻게 보나요?</span></summary><p>선발시험은 2027년 1월 17일(주일) 오후 2시에 있습니다. 시험 범위와 장소는 <span class="ask">추후에 공지될 예정입니다.</span></p></details>
-      <details><summary><b>Q08</b><span>서류 외에 따로 제출할 것이 있나요?</span></summary><p>네. 1월 17일(주일)부터 29일(금)까지 교역자 인터뷰가 이어지고, 1월 24일(주일) 자정까지 큐티와 독후감(『길』)을 메일로 제출합니다.</p></details>
+      <details><summary><b>Q08</b><span>서류 외에 따로 제출할 것이 있나요?</span></summary><p>네. 1월 17일(주일)부터 29일(금)까지 교역자 인터뷰가 이어지고, 1월 24일(주일) 23:59까지 큐티와 독후감(『길』)을 메일로 제출합니다.</p></details>
       <details><summary><b>Q09</b><span>야근이나 출장으로 결석하면 어떻게 되나요?</span></summary><p>결석과 보충에 관한 기준은 훈련 교역자에게 별도로 문의해 주세요. 미리 알 수 있는 일정은 지원 전에 교역자와 상의해 주세요.</p></details>
       <details><summary><b>Q10</b><span>수료 후 반드시 리더로 섬겨야 하나요?</span></summary><p>네. 제자훈련은 리더를 세우는 훈련입니다. 지원 자격에 「제자훈련 수료 후 청년부에서 리더로 최소 1년 6개월 이상 섬길 수 있는 청년」이 포함되어 있으며, 리더 서임은 청년부 교역자 사정회를 통해 최종 결정됩니다.</p></details>
-      <details><summary><b>Q11</b><span>이번에 지원하지 않으면 다음 기회는 언제인가요?</span></summary><p>이번 모집은 2027년 1월 16일(토) 자정에 마감됩니다. 다음 모집 시기는 <span class="ask">추후에 공지될 예정입니다.</span> 다만 미루는 사이 마음이 식기 쉽다는 것을 우리 모두 압니다. 고민이 된다면 지금 교역자와 먼저 이야기 나눠 보세요.</p></details>
+      <details><summary><b>Q11</b><span>이번에 지원하지 않으면 다음 기회는 언제인가요?</span></summary><p>이번 모집은 2027년 1월 16일(토) 23:59에 마감됩니다. 다음 모집 시기는 <span class="ask">추후에 공지될 예정입니다.</span> 다만 미루는 사이 마음이 식기 쉽다는 것을 우리 모두 압니다. 고민이 된다면 지금 교역자와 먼저 이야기 나눠 보세요.</p></details>
     </div>
     <div class="ov-links"><a class="btn btn-line" href="#qualify">제자훈련 지원 자격</a><a class="btn btn-line" href="#apply">돌아가기</a></div>
     <div class="mark ov-mark"><svg class="star" viewBox="-50 -50 100 100" aria-hidden="true"></svg><b class="brand"></b></div>
@@ -842,7 +844,7 @@ const month=i=>{cur=i;const M=MS[i],t=now(),ti=idx(t);let h=[...'일월화수목
     const c=[r?r[2]:'',k?'key':'',r&&n===r[0]?'start':'',r&&n===r[1]?'end':''].filter(Boolean).join(' ');
     h+=`<span class="day ${c}"><em${ti===i&&t.getDate()===n?' aria-current="date"':''}>${n}</em><i></i>${k?`<strong>${k}</strong>`:''}</span>`}
   const has=x=>M.range.some(r=>r[2]===x);
-  body.innerHTML=`<div class="index">${has('reg')?'<span><i></i>서류 접수</span>':''}${has('int')?'<span><i class="int"></i>인터뷰</span>':''}<span><i class="dot"></i>주요 일정</span></div><div class="week" style="--rows:${Math.ceil((new Date(M.y,M.m-1,1).getDay()+new Date(M.y,M.m,0).getDate())/7)};" data-n="${M.intake?0:M.list.length}">${h}</div><div class="summary">${M.list.map(l=>`<p><b>${l[0]}</b><span>${l[1]}</span></p>`).join('')}${M.intake?`<dl>${M.intake.map(l=>`<div><dt>${l[0]}</dt><dd>${l[1]}</dd></div>`).join('')}</dl>`:''}</div>`;
+  body.innerHTML=`<div class="index">${has('reg')?'<span><i></i>서류 접수</span>':''}${has('int')?'<span><i class="int"></i>인터뷰</span>':''}</div><div class="week" style="--rows:${Math.ceil((new Date(M.y,M.m-1,1).getDay()+new Date(M.y,M.m,0).getDate())/7)};" data-n="${M.intake?0:M.list.length}">${h}</div><div class="summary">${M.list.map(l=>`<p><b>${l[0]}</b><span>${l[1]}</span></p>`).join('')}${M.intake?`<dl>${M.intake.map(l=>`<div><dt>${l[0]}</dt><dd>${l[1]}</dd></div>`).join('')}</dl>`:''}</div>`;
   [...tabs.children].forEach((b,j)=>b.setAttribute('aria-pressed',j===i))};
 tabs.addEventListener('click',e=>{const b=e.target.closest('button');if(b)month(+b.dataset.i)});
 const day=()=>{const t=now(),k=t.toDateString();if(k===tKey)return;const first=!tKey;tKey=k;month(first?Math.min(MS.length-1,Math.max(0,idx(t))):cur)};
