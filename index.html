@@ -262,6 +262,10 @@ html.ov-open{overflow:hidden}
 .week .start i,.week>:nth-child(7n+1) i{border-top-left-radius:12px;border-bottom-left-radius:12px}.week .end i,.week>:nth-child(7n) i{border-top-right-radius:12px;border-bottom-right-radius:12px}
 .week .start i{left:calc(50% - 16px)}.week .end i{right:calc(50% - 16px)}.week>:nth-child(7n):not(.end) i{right:0}
 .week strong{position:relative;display:block;margin:2px 0 3px;font-size:clamp(10px,2.65vw,12px);font-weight:600;line-height:1.15;letter-spacing:-.04em;white-space:nowrap;color:var(--deep)}
+/* 꼭 봐야 하는 날(발표·OT): 둥근 네모 박스 */
+#schedule .index:empty{min-height:10px}.index:empty+.week small{padding-bottom:7px}
+.week .box{padding-bottom:6px}.week .box::before{content:'';position:absolute;top:-3px;height:46px;left:50%;width:min(calc(100% - 2px),60px);transform:translateX(-50%);border-radius:14px;background:var(--deep);box-shadow:0 6px 16px rgba(9,14,64,.22)}
+.week .box em{color:#fff;font-size:16px}.week .box strong{z-index:1;margin:0 0 3px;color:#fff;font-size:12.5px;letter-spacing:-.02em}.week .box em[aria-current]{background:#fff;color:var(--deep)!important}
 .summary{margin-top:clamp(4px,1vh,12px);font-size:14.5px;line-height:1.45}
 .summary p{display:grid;grid-template-columns:11.4em minmax(0,1fr);gap:8px;padding:clamp(4px,.85vh,8px) 0;border-top:1px solid rgba(9,14,64,.1)}
 .summary p b{font-weight:600;color:var(--deep);letter-spacing:-.03em;white-space:nowrap}
@@ -671,7 +675,7 @@ const CONFIG={
      intake:[['지원서 작성','현 GBS 리더에게 양식을 받아 작성'],['본인 제출','지원서와 학교 수료증 사본 또는 단기선교 확인증을 이메일로 제출'],['추천서 요청','현 GBS 리더와 전 GBS 리더에게 각 1부씩 요청<br>각 리더가 직접 이메일로 제출']]},
     {y:2027,m:1,range:[[1,16,'reg'],[17,29,'int']],marks:{16:'접수 마감',17:'선발 시험',24:'과제 제출',29:'인터뷰 종료'},
      list:[['1.16(토) 23:59','지원서 · 추천서 마감'],['1.17(주일) 14:00','선발 시험 · 별도 공고 참고'],['1.17(주일) – 1.29(금)','교역자 인터뷰 기간'],['1.24(주일) 23:59','큐티 · 『길』 독후감 제출']]},
-    {y:2027,m:2,range:[],marks:{2:'발표',27:'OT'},list:[['2.2(화)','합격자 개별 안내'],['2.27(토) 06:30','오리엔테이션 · 토비새 참석 이후 진행'],['2월 말','32주 훈련 시작 · 매주 반별 모임']]}
+    {y:2027,m:2,range:[],marks:{2:'발표',27:'OT'},box:[2,27],list:[['2.2(화)','합격자 개별 안내'],['2.27(토) 06:30','오리엔테이션 · 토비새 참석 이후 진행'],['2월 말','32주 훈련 시작 · 매주 반별 모임']]}
   ],
   facts:[
     ['모집 대상','청년부 등록 청년<br>1990년 1월 1일 이후 출생'],
@@ -879,7 +883,7 @@ const idx=d=>(d.getFullYear()-MS[0].y)*12+d.getMonth()+1-MS[0].m;
 tabs.innerHTML=MS.map((m,i)=>`<button type="button" data-i="${i}">${m.y}. ${String(m.m).padStart(2,'0')}</button>`).join('');
 const month=i=>{cur=i;const M=MS[i],t=now(),ti=idx(t);let h=[...'일월화수목금토'].map(x=>`<small>${x}</small>`).join('')+'<span class="empty" aria-hidden="true"></span>'.repeat(new Date(M.y,M.m-1,1).getDay());
   for(let n=1;n<=new Date(M.y,M.m,0).getDate();n++){const r=M.range.find(r=>n>=r[0]&&n<=r[1]),k=M.marks[n];
-    const c=[r?r[2]:'',k?'key':'',r&&n===r[0]?'start':'',r&&n===r[1]?'end':''].filter(Boolean).join(' ');
+    const c=[r?r[2]:'',k?'key':'',M.box&&M.box.includes(n)?'box':'',r&&n===r[0]?'start':'',r&&n===r[1]?'end':''].filter(Boolean).join(' ');
     h+=`<span class="day ${c}"><em${ti===i&&t.getDate()===n?' aria-current="date"':''}>${n}</em><i></i>${k?`<strong>${k}</strong>`:''}</span>`}
   const has=x=>M.range.some(r=>r[2]===x);
   body.innerHTML=`<div class="index">${has('reg')?'<span><i></i>서류 접수</span>':''}${has('int')?'<span><i class="int"></i>인터뷰</span>':''}</div><div class="week" style="--rows:${Math.ceil((new Date(M.y,M.m-1,1).getDay()+new Date(M.y,M.m,0).getDate())/7)};" data-n="${M.intake?0:M.list.length}">${h}</div><div class="summary">${M.list.map(l=>`<p><b>${l[0]}</b><span>${l[1]}</span></p>`).join('')}${M.intake?`<dl>${M.intake.map(l=>`<div><dt>${l[0]}</dt><dd>${l[1]}</dd></div>`).join('')}</dl>`:''}</div>`;
