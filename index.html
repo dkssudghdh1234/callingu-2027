@@ -413,9 +413,9 @@ dialog button{position:fixed;top:18px;right:22px;color:#fff;font-size:12px;lette
   #voices{display:block;height:100vh;min-height:600px}html.tp #voices{height:calc(var(--vh1)*100)}
   #voices>.wrap{display:flex;flex-direction:column;height:100%}
   #voices .lhead .star{margin-bottom:8px}#voices .lhead h2{margin-top:8px;line-height:1.35}
-  .voices{flex:1;min-height:0;display:flex;gap:0;margin-top:16px;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;scrollbar-width:none}
+  .voices{--side:18px;flex:1;min-height:0;display:flex;gap:0;margin:16px calc(var(--side)*-1) 0;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;scrollbar-width:none}
   .voices::-webkit-scrollbar{display:none}
-  .voice{flex:0 0 100%;min-width:0;height:100%;display:flex;flex-direction:column;align-items:center;scroll-snap-align:start;scroll-snap-stop:always}
+  .voice{flex:0 0 100%;min-width:0;height:100%;padding:0 var(--side);display:flex;flex-direction:column;align-items:center;scroll-snap-align:start;scroll-snap-stop:always}
   .voice .pic{flex:none;width:auto;height:52%;aspect-ratio:3/4}
   .voice .vt{flex:1;min-height:0;width:100%;align-items:center;text-align:center}
   .voice blockquote{margin-top:18px;padding-top:15px;font-size:14.5px;line-height:1.7}
@@ -797,7 +797,9 @@ $('voiceList').addEventListener('click',e=>{const a=e.target.closest('.more');if
   const list=$('voiceList'),nav=$('voiceNav'),dots=nav.querySelector('span'),one=matchMedia('(max-width:600px)'),N=CONFIG.voices.length;
   dots.innerHTML='<i></i>'.repeat(N);
   const at=()=>Math.max(0,Math.min(N-1,Math.round(list.scrollLeft/(list.clientWidth||1))));
-  const mark=()=>{const n=at();[...dots.children].forEach((d,i)=>d.classList.toggle('on',i===n))};
+  const mark=()=>{const n=at(),x=list.scrollLeft/(list.clientWidth||1);[...dots.children].forEach((d,i)=>d.classList.toggle('on',i===n));
+    [...list.children].forEach((c,i)=>{const t=Math.abs(i-x),set=(q,v)=>c.querySelector(q).style.opacity=one.matches?Math.max(0,v).toFixed(3):'';
+      set('.vt',1-t*2.1);set('.pic',1-t*.9)})};   // 넘기는 동안 글은 완전히 흐려졌다가 다음 글이 떠오르고(두 글이 함께 읽히지 않게), 사진은 옅게 이어짐
   const turn=d=>{const n=at(),t=(n+d+N)%N,wrap=Math.abs(t-n)>1;
     list.scrollTo({left:t*list.clientWidth,behavior:wrap?'instant':'smooth'});
     if(wrap&&list.animate)list.animate([{opacity:0},{opacity:1}],{duration:500,easing:'ease'})};
